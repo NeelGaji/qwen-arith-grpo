@@ -7,7 +7,7 @@
 #SBATCH --gres=gpu:1
 #SBATCH --time=01:00:00
 #SBATCH --output=logs/%x-%j.out
-## If your cluster/course needs it, uncomment and fill in:
+## Account: pass `sbatch --account=<acct> ...` or `export SBATCH_ACCOUNT=<acct>` (see README).
 ##SBATCH --account=<course_or_lab_account>
 ##SBATCH --partition=<gpu_partition>
 #

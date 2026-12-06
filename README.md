@@ -44,7 +44,13 @@ cat outputs/compare_validation.txt    # one-line-per-template comparison
 # per-template tables + every completion: outputs/base_validation_<template>/
 ```
 
-If your course gives you a SLURM account/partition, uncomment those lines in `slurm/*.sbatch`.
+**SLURM account** (needed if sbatch says `please specify --account=`). Find yours with
+`sacctmgr -nP show assoc user=$USER format=account`, then either pass it per job
+(`sbatch --account=<acct> slurm/eval_base.sbatch`) or set it once in `~/.bashrc`:
+`export SBATCH_ACCOUNT=<acct>` (sbatch reads this env var natively; no script edits needed).
+
+**Without sbatch** (300 questions x 5 templates is a few minutes on an A100), inside an `srun` GPU shell:
+`python scripts/evaluate.py --templates all` (or `--templates v1_zeroshot,v2_steps_fewshot`).
 
 Run long things with `sbatch`, not in an OnDemand/Jupyter terminal: the job survives a disconnect.
 
