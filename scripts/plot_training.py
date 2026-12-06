@@ -40,7 +40,7 @@ def smooth(y, k=5):
 
 runs = sys.argv[1:]
 fig, ax = plt.subplots(2, 3, figsize=(15, 8))
-panels = [("reward", "train reward (mean of group)"),
+panels = [("rewards/exact_match/mean", "train accuracy (exact match, sampled)"),
           ("frac_reward_zero_std", "fraction of groups with zero reward variance"),
           ("kl", "KL to base"),
           ("completions/mean_length", "mean completion tokens"),

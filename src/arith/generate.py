@@ -75,3 +75,26 @@ def generate(tok, model, expressions, template: str, batch_size: int = 32,
         print(f"  generated {min(i + batch_size, len(expressions))}/{len(expressions)} "
               f"({time.time() - t0:.0f}s)", flush=True)
     return out
+
+
+def adapter_template(adapter: str | None):
+    """Template an adapter was trained with, from run_args.json next to it (or None)."""
+    import json
+    import os
+
+    if not adapter:
+        return None
+    for d in (adapter, os.path.dirname(os.path.normpath(adapter))):
+        p = os.path.join(d, "run_args.json")
+        if os.path.exists(p):
+            return json.load(open(p)).get("template")
+    return None
+
+
+def resolve_template(adapter: str | None, requested: str | None, default: str) -> str:
+    """Use the adapter's training template unless told otherwise; refuse a silent mismatch."""
+    trained = adapter_template(adapter)
+    if requested and trained and requested != trained:
+        raise SystemExit(f"adapter was trained with template {trained!r} but --template {requested!r} "
+                         f"was given. Pass --allow-template-mismatch if this is intentional.")
+    return requested or trained or default

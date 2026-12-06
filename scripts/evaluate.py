@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 import torch  # noqa: E402
 
 from arith.data import DIFFICULTIES, load_split  # noqa: E402
-from arith.generate import BASE_MODEL, load_model, generate  # noqa: E402
+from arith.generate import BASE_MODEL, generate, load_model, resolve_template  # noqa: E402
 from arith.parsing import classify, gold_appears, is_strict_format, parse_final  # noqa: E402
 from arith.prompts import DEFAULT_TEMPLATE, TEMPLATES  # noqa: E402
 
@@ -117,6 +117,7 @@ def main():
                     help="comma-separated templates, or 'all'. Model is loaded once; a comparison "
                          "table is written to <out-dir>/compare_<split>[_<run-name>].txt")
     ap.add_argument("--adapter", default=None, help="path to LoRA adapter dir; omit for frozen base")
+    ap.add_argument("--allow-template-mismatch", action="store_true")
     ap.add_argument("--batch-size", type=int, default=32)
     ap.add_argument("--dtype", default="auto", choices=["auto", "bf16", "fp16", "fp32"])
     ap.add_argument("--limit", type=int, default=None, help="first N rows only (smoke test)")
@@ -129,7 +130,8 @@ def main():
     elif args.templates:
         templates = [t.strip() for t in args.templates.split(",") if t.strip()]
     else:
-        templates = [args.template or DEFAULT_TEMPLATE]
+        templates = [args.template if args.allow_template_mismatch and args.template
+                     else resolve_template(args.adapter, args.template, DEFAULT_TEMPLATE)]
     unknown = [t for t in templates if t not in TEMPLATES]
     if unknown:
         ap.error(f"unknown templates {unknown}; choose from {sorted(TEMPLATES)}")

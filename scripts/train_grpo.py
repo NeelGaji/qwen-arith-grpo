@@ -29,7 +29,7 @@ from arith.data import DIFFICULTIES, load_split  # noqa: E402
 from arith.generate import pick_dtype  # noqa: E402
 from arith.parsing import parse_final  # noqa: E402
 from arith.prompts import TEMPLATES, build_messages  # noqa: E402
-from arith.rewards import REWARDS  # noqa: E402
+from arith.rewards import REWARDS, exact_match  # noqa: E402
 
 PARAM_LIMIT = 1_000_000
 
@@ -157,6 +157,7 @@ def main():
         output_dir=args.output_dir,
         num_generations=args.num_generations,
         per_device_train_batch_size=args.micro_batch,
+        reward_weights=[1.0, 0.0],  # second func = exact_match, logged only
         gradient_accumulation_steps=completions_per_step // args.micro_batch,
         max_completion_length=args.max_completion_length,
         temperature=args.temperature,
@@ -178,7 +179,7 @@ def main():
     )
     val_cb = ValEval(tok, val, args.template, 2 if args.smoke else args.eval_every,
                      os.path.join(args.output_dir, "val_history.jsonl"), batch_size=64)
-    trainer = GRPOTrainer(model=model, reward_funcs=[REWARDS[args.reward]], args=cfg,
+    trainer = GRPOTrainer(model=model, reward_funcs=[REWARDS[args.reward], exact_match], args=cfg,
                           train_dataset=ds, processing_class=tok, callbacks=[val_cb])
 
     last = get_last_checkpoint(args.output_dir) if os.path.isdir(args.output_dir) else None

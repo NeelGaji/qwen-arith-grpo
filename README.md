@@ -17,6 +17,7 @@ scripts/evaluate.py     labelled split -> metrics.json, summary.txt, predictions
 scripts/predict.py      test split -> Kaggle CSV (+ raw completions). The exact inference script.
 scripts/analyze_misses.py  which arithmetic step fails on wrong answers (diagnostics only)
 scripts/train_grpo.py   GRPO + LoRA (TRL), resumable, periodic greedy val eval
+scripts/compare_runs.py    paired base-vs-adapter comparison (fixed/broken, McNemar p)
 scripts/plot_training.py   reward / KL / length / val-accuracy curves for the report
 src/arith/rewards.py    reward functions (use the same parser as inference)
 scripts/hpc/            env setup + activate for NYU HPC
@@ -86,8 +87,21 @@ tail -f logs/qwen-grpo-<jobid>.out                # [val] lines = greedy val acc
 - The adapter must be evaluated/submitted with the template it was trained with
   (`run_args.json`): `python scripts/evaluate.py --adapter checkpoints/<run>/checkpoint-<N> --template <t>`.
 
+## Step 4: is the adapter really better? (paired)
+```bash
+python scripts/evaluate.py --adapter checkpoints/<run>/final --run-name <run>     # template auto-read from run_args.json
+python scripts/compare_runs.py outputs/base_validation_v1_oneshot outputs/<run>_v1_oneshot
+```
+Shows questions fixed vs broken per difficulty, with an exact McNemar p-value.
+
+Rewards (`--reward`): `starter` (1/0.1/0), `strict`, `near_miss` (wrong answers within 10%
+of gold get up to +0.4), `step_check` (wrong answers get +0.4 x fraction of written steps
+that are arithmetically right). Train accuracy is always logged as `rewards/exact_match/mean`.
+
 ## Making a submission
 ```bash
+python scripts/predict.py --adapter checkpoints/<run>/final --out outputs/submissions/<run>.csv
+# prints: rows=600 unique_ids=600 sentinel_-999999=0 ... (template comes from the adapter's run_args.json)
 TEMPLATE=v1_zeroshot sbatch slurm/predict.sbatch                     # frozen base
 ADAPTER=checkpoints/<run>/final TEMPLATE=<t> sbatch slurm/predict.sbatch   # later, with LoRA
 ```
