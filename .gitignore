@@ -1,0 +1,13 @@
+# Competition data stays local (Kaggle rules; repo is public)
+data/*
+!data/README.md
+outputs/
+checkpoints/
+logs/
+*.pyc
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+wandb/
+.DS_Store
+.pytest_cache/
