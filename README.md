@@ -10,7 +10,7 @@ integer on the last line starting with `FINAL:`). No difficulty/id in the prompt
 
 ## Layout
 ```
-src/arith/prompts.py    fixed prompt templates (v1_zeroshot, v1_oneshot)
+src/arith/prompts.py    fixed prompt templates (v1_*: answer-only style; v2_*: forced step-by-step working)
 src/arith/parsing.py    the answer parser + miss diagnostics
 src/arith/generate.py   model/adapter loading + batched greedy generation
 scripts/evaluate.py     labelled split -> metrics.json, summary.txt, predictions.jsonl
@@ -37,12 +37,16 @@ pytest -q tests                                                     # parser tes
 python scripts/evaluate.py --limit 12 --batch-size 4 --run-name smoke   # 1-min smoke test, read the completions
 exit
 
-# full baseline: both templates on all 300 validation questions
+# full baseline: every template on all 300 validation questions, one job, model loaded once
 mkdir -p logs && sbatch slurm/eval_base.sbatch
-cat logs/qwen-eval-base-*.out   # summary tables; details in outputs/base_validation_*/
+squeue -u $USER                       # wait for it to finish (safe to close the terminal)
+cat outputs/compare_validation.txt    # one-line-per-template comparison
+# per-template tables + every completion: outputs/base_validation_<template>/
 ```
 
 If your course gives you a SLURM account/partition, uncomment those lines in `slurm/*.sbatch`.
+
+Run long things with `sbatch`, not in an OnDemand/Jupyter terminal: the job survives a disconnect.
 
 ## Making a submission
 ```bash

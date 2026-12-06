@@ -33,6 +33,62 @@ TEMPLATES = {
     ],
 }
 
+# ---- v2: force visible working ------------------------------------------------------
+# Smoke test on the base model showed v1_zeroshot gets 100% format but ~5 new tokens: the
+# model answers "FINAL: N" with no working, and misses every hard question. v2 makes the
+# working mandatory. All worked examples below are written by us and do not appear in
+# train/validation/test (checked); three come from the competition page.
+
+SYSTEM_V2 = "You are a careful math tutor. You always show your work before the answer."
+
+_INSTRUCTION_V2 = (
+    "Compute the value of the expression step by step.\n"
+    "Rules:\n"
+    "- Respect order of operations: parentheses first, then multiplication, then addition "
+    "and subtraction from left to right.\n"
+    "- Write exactly one calculation per line, in the form `a op b = c`.\n"
+    "- Do not skip steps, even when the problem looks easy.\n"
+    "- After the steps, write the last line exactly as `FINAL: <integer>` and nothing after it."
+)
+
+# Same rules, plus: break multi-digit multiplication into tens and ones.
+_INSTRUCTION_V2_DECOMP = _INSTRUCTION_V2.replace(
+    "- Do not skip steps",
+    "- When multiplying two numbers that both have two or more digits, split the second "
+    "number into tens and ones, multiply each part, then add.\n- Do not skip steps",
+)
+
+_SHOTS_STEPS = [
+    ("47 + 38", "47 + 38 = 85\nFINAL: 85"),
+    ("36 + 7 * 8", "7 * 8 = 56\n36 + 56 = 92\nFINAL: 92"),
+    ("(43 - 17) * 6", "43 - 17 = 26\n26 * 6 = 156\nFINAL: 156"),
+]
+
+_SHOTS_DECOMP = _SHOTS_STEPS + [
+    ("58 * 47 - 19",
+     "58 * 40 = 2320\n58 * 7 = 406\n2320 + 406 = 2726\n2726 - 19 = 2707\nFINAL: 2707"),
+]
+
+
+def _fewshot(system, instruction, shots, expr):
+    msgs = [{"role": "system", "content": system}]
+    for i, (q, a) in enumerate(shots):
+        content = f"{instruction}\n\nExpression: {q}" if i == 0 else f"Expression: {q}"
+        msgs += [{"role": "user", "content": content}, {"role": "assistant", "content": a}]
+    msgs.append({"role": "user", "content": f"Expression: {expr}"})
+    return msgs
+
+
+TEMPLATES.update({
+    "v2_steps_zeroshot": lambda expr: [
+        {"role": "system", "content": SYSTEM_V2},
+        {"role": "user", "content": f"{_INSTRUCTION_V2}\n\nExpression: {expr}"},
+    ],
+    "v2_steps_fewshot": lambda expr: _fewshot(SYSTEM_V2, _INSTRUCTION_V2, _SHOTS_STEPS, expr),
+    "v2_decomp_fewshot": lambda expr: _fewshot(
+        SYSTEM_V2, _INSTRUCTION_V2_DECOMP, _SHOTS_DECOMP, expr),
+})
+
 DEFAULT_TEMPLATE = "v1_zeroshot"
 
 
