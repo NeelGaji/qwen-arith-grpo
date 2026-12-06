@@ -16,6 +16,7 @@ import time
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
+import pandas as pd  # noqa: E402
 import torch  # noqa: E402
 from datasets import Dataset  # noqa: E402
 from peft import LoraConfig, get_peft_model  # noqa: E402
@@ -81,6 +82,10 @@ def main():
     ap.add_argument("--reward", default="starter", choices=sorted(REWARDS))
     ap.add_argument("--difficulties", default="easy,medium,hard",
                     help="training-set filter (curriculum). Inference prompt never sees difficulty.")
+    ap.add_argument("--guard", default="easy,medium",
+                    help="difficulties to sample --guard-n extra rows from (anti-forgetting mix)")
+    ap.add_argument("--guard-n", type=int, default=0,
+                    help="extra rows sampled (fixed by --seed) from --guard difficulties not in --difficulties")
     # LoRA
     ap.add_argument("--lora-r", type=int, default=8)
     ap.add_argument("--lora-alpha", type=int, default=16)
@@ -109,7 +114,13 @@ def main():
     # ---- data: conversational prompts built from the SAME template used at inference
     diffs = [d.strip() for d in args.difficulties.split(",")]
     train = load_split(args.data_dir, "train")
-    train = train[train["difficulty"].isin(diffs)].reset_index(drop=True)
+    main_rows = train[train["difficulty"].isin(diffs)]
+    if args.guard_n:
+        pool = train[train["difficulty"].isin(args.guard.split(",")) & ~train["difficulty"].isin(diffs)]
+        main_rows = pd.concat([main_rows, pool.sample(n=min(args.guard_n, len(pool)),
+                                                       random_state=args.seed)])
+    train = main_rows.reset_index(drop=True)
+    print(f"train rows: {len(train)}  {train['difficulty'].value_counts().to_dict()}", flush=True)
     val = load_split(args.data_dir, "validation")
     if args.smoke:
         train, val = train.head(32), val.head(12)
@@ -164,7 +175,6 @@ def main():
         report_to="none",
         log_completions=True,
         num_completions_to_print=2,
-        gradient_checkpointing=False,
     )
     val_cb = ValEval(tok, val, args.template, 2 if args.smoke else args.eval_every,
                      os.path.join(args.output_dir, "val_history.jsonl"), batch_size=64)

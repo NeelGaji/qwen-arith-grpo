@@ -75,6 +75,9 @@ tail -f logs/qwen-grpo-<jobid>.out                # [val] lines = greedy val acc
 - Resumes automatically: requeues itself before the time limit, and resubmitting the same
   command continues from the last `checkpoint-*` in `checkpoints/$RUN`. Don't change
   hyperparameters under an existing `RUN` name; use a new name.
+- No SLURM account yet? Inside an interactive GPU session:
+  `bash scripts/hpc/train_bg.sh grpo_v1os_hardguard --difficulties hard --guard-n 150 --save-every 10 --eval-every 10`
+  then `tail -f logs/grpo_v1os_hardguard.log`. Re-run the same line after any disconnect to resume.
 - Quick pipeline check first: `python scripts/train_grpo.py --output-dir checkpoints/smoke --smoke` (srun shell).
 - Defaults = course starter (LoRA r=8 on q_proj,v_proj = 540,672 params, group 4, reward
   1/0.1/0, KL beta 0.04) except 128 completion tokens to match inference. Script refuses >1M params.
