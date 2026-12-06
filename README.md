@@ -15,6 +15,10 @@ src/arith/parsing.py    the answer parser + miss diagnostics
 src/arith/generate.py   model/adapter loading + batched greedy generation
 scripts/evaluate.py     labelled split -> metrics.json, summary.txt, predictions.jsonl
 scripts/predict.py      test split -> Kaggle CSV (+ raw completions). The exact inference script.
+scripts/analyze_misses.py  which arithmetic step fails on wrong answers (diagnostics only)
+scripts/train_grpo.py   GRPO + LoRA (TRL), resumable, periodic greedy val eval
+scripts/plot_training.py   reward / KL / length / val-accuracy curves for the report
+src/arith/rewards.py    reward functions (use the same parser as inference)
 scripts/hpc/            env setup + activate for NYU HPC
 slurm/                  sbatch jobs
 tests/                  parser unit tests
@@ -53,6 +57,31 @@ cat outputs/compare_validation.txt    # one-line-per-template comparison
 `python scripts/evaluate.py --templates all` (or `--templates v1_zeroshot,v2_steps_fewshot`).
 
 Run long things with `sbatch`, not in an OnDemand/Jupyter terminal: the job survives a disconnect.
+
+## Step 2: where do hard questions fail?
+```bash
+python scripts/analyze_misses.py outputs/base_validation_v1_oneshot outputs/base_validation_v2_steps_fewshot
+```
+Counts, per hard pattern (`N * N - N` vs `(N - N) * N`), which written step is wrong first
+(multiplication / subtraction / chain / answer-only), with example completions. CPU, seconds.
+
+## Step 3: GRPO training
+```bash
+export SBATCH_ACCOUNT=<acct>                      # once, or put it in ~/.bashrc
+sbatch slurm/train_grpo.sbatch                    # starter config, template v1_oneshot
+RUN=grpo_v2steps TEMPLATE=v2_steps_fewshot sbatch slurm/train_grpo.sbatch   # controlled variation
+tail -f logs/qwen-grpo-<jobid>.out                # [val] lines = greedy val acc every 20 steps
+```
+- Resumes automatically: requeues itself before the time limit, and resubmitting the same
+  command continues from the last `checkpoint-*` in `checkpoints/$RUN`. Don't change
+  hyperparameters under an existing `RUN` name; use a new name.
+- Quick pipeline check first: `python scripts/train_grpo.py --output-dir checkpoints/smoke --smoke` (srun shell).
+- Defaults = course starter (LoRA r=8 on q_proj,v_proj = 540,672 params, group 4, reward
+  1/0.1/0, KL beta 0.04) except 128 completion tokens to match inference. Script refuses >1M params.
+- Outputs: `val_history.jsonl` (pick the checkpoint by val), `final/` adapter,
+  `param_count.json`, `train_summary.json`. Curves: `python scripts/plot_training.py checkpoints/<run>`.
+- The adapter must be evaluated/submitted with the template it was trained with
+  (`run_args.json`): `python scripts/evaluate.py --adapter checkpoints/<run>/checkpoint-<N> --template <t>`.
 
 ## Making a submission
 ```bash
