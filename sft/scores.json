@@ -1,0 +1,51 @@
+[
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/sft/checkpoint-226",
+    "all": 0.9166666666666666,
+    "easy": 0.99,
+    "medium": 0.94,
+    "hard": 0.82
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/sft/checkpoint-452",
+    "all": 0.9366666666666666,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.82
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/sft/checkpoint-904",
+    "all": 0.9233333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.77
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/sft/checkpoint-1356",
+    "all": 0.9266666666666666,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.79
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/sft/checkpoint-2034",
+    "all": 0.92,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.77
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/sft/checkpoint-2712",
+    "all": 0.9166666666666666,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.76
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/sft/checkpoint-3390",
+    "all": 0.9166666666666666,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.76
+  }
+]

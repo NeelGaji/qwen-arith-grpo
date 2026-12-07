@@ -1,0 +1,44 @@
+[
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/grpo/checkpoint-100",
+    "all": 0.9333333333333333,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.81
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/grpo/checkpoint-200",
+    "all": 0.9333333333333333,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.8
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/grpo/checkpoint-300",
+    "all": 0.94,
+    "easy": 1.0,
+    "medium": 1.0,
+    "hard": 0.82
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/grpo/checkpoint-400",
+    "all": 0.9366666666666666,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.82
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/grpo/checkpoint-500",
+    "all": 0.94,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.83
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Fresh_20261206/trace/grpo/checkpoint-600",
+    "all": 0.94,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 0.83
+  }
+]
