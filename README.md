@@ -44,7 +44,7 @@ GRPO improved validation accuracy by one question (0.33 percentage points). Chec
 
 ## Repository contents
 
-- `Arithmetic_Fresh_T4.ipynb`: executed Colab notebook, with outputs.
+- `Arithmetic_Multi_ModuleLoRA+GRPO_Approach.ipynb`: executed Colab notebook, with outputs.
 - `final/`: exact exported training, reward, trace, common and inference scripts, pinned dependencies, selected configuration and final adapter including tokenizer files.
 - `final/submission.csv`: 600 saved predictions, in sample submission ID order.
 - `sft/`, `grpo/`: measured training histories, scores, statistics, plots and selected validation completions.
