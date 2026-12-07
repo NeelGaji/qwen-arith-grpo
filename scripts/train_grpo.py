@@ -78,7 +78,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--output-dir", required=True)
-    ap.add_argument("--template", default="v1_oneshot", choices=sorted(TEMPLATES))
+    ap.add_argument("--template", default=None, choices=sorted(TEMPLATES),
+                    help="default: the --init-adapter's template, else v1_oneshot")
     ap.add_argument("--reward", default="starter", choices=sorted(REWARDS))
     ap.add_argument("--difficulties", default="easy,medium,hard",
                     help="training-set filter (curriculum). Inference prompt never sees difficulty.")
@@ -91,6 +92,11 @@ def main():
     ap.add_argument("--lora-alpha", type=int, default=16)
     ap.add_argument("--lora-dropout", type=float, default=0.0)
     ap.add_argument("--target-modules", default="q_proj,v_proj")
+    ap.add_argument("--lora-preset", default=None, help="'distributed' or 'qv8' (overrides --lora-r/"
+                    "--lora-alpha/--target-modules); see scripts/train_sft.py")
+    ap.add_argument("--init-adapter", default=None,
+                    help="continue training this LoRA adapter (e.g. checkpoints/sft_pp/best) instead "
+                         "of a fresh one; --template defaults to the one it was trained with")
     # GRPO
     ap.add_argument("--num-generations", type=int, default=4)
     ap.add_argument("--prompts-per-step", type=int, default=16)
@@ -107,6 +113,7 @@ def main():
     ap.add_argument("--smoke", action="store_true", help="tiny run to check the pipeline")
     args = ap.parse_args()
 
+    args.template = gen_mod.resolve_template(args.init_adapter, args.template, "v1_oneshot")
     os.makedirs(args.output_dir, exist_ok=True)
     with open(os.path.join(args.output_dir, "run_args.json"), "w") as f:
         json.dump(vars(args), f, indent=2)
@@ -136,9 +143,21 @@ def main():
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(gen_mod.BASE_MODEL, dtype=pick_dtype("auto"))
-    lcfg = LoraConfig(r=args.lora_r, lora_alpha=args.lora_alpha, lora_dropout=args.lora_dropout,
-                      target_modules=args.target_modules.split(","), task_type="CAUSAL_LM")
-    model = get_peft_model(model, lcfg)
+    if args.init_adapter:
+        from peft import PeftModel
+        model = PeftModel.from_pretrained(model, args.init_adapter, is_trainable=True)
+        print(f"init adapter: {args.init_adapter}", flush=True)
+    else:
+        if args.lora_preset:
+            from train_sft import lora_config
+            lcfg = lora_config(args.lora_preset, args.lora_dropout)
+        else:
+            lcfg = LoraConfig(r=args.lora_r, lora_alpha=args.lora_alpha, lora_dropout=args.lora_dropout,
+                              target_modules=args.target_modules.split(","), task_type="CAUSAL_LM")
+        model = get_peft_model(model, lcfg)
+    for p in model.parameters():
+        if p.requires_grad:
+            p.data = p.data.float()  # fp32 adapters on a bf16 base
     n_train = sum(p.numel() for p in model.parameters() if p.requires_grad)
     n_frozen_trainable = sum(p.numel() for n, p in model.named_parameters()
                              if p.requires_grad and "lora_" not in n)
@@ -146,7 +165,8 @@ def main():
     assert n_frozen_trainable == 0, "a non-LoRA parameter is trainable; base must stay frozen"
     assert n_train <= PARAM_LIMIT, f"{n_train:,} trainable params exceeds the 1M limit"
     with open(os.path.join(args.output_dir, "param_count.json"), "w") as f:
-        json.dump({"trainable": n_train, "r": args.lora_r, "alpha": args.lora_alpha,
+        json.dump({"trainable": n_train, "init_adapter": args.init_adapter,
+                   "lora_preset": args.lora_preset, "r": args.lora_r, "alpha": args.lora_alpha,
                    "target_modules": args.target_modules}, f, indent=2)
 
     # ---- GRPO config. per_device_train_batch_size counts COMPLETIONS.

@@ -89,6 +89,25 @@ TEMPLATES.update({
         SYSTEM_V2, _INSTRUCTION_V2_DECOMP, _SHOTS_DECOMP, expr),
 })
 
+
+# ---- t*: SFT trace templates (user message only, no few-shot; the trace is learned) ----
+# t1_digit reproduces the teammate's prompt from branch accuracy-93.333 word for word.
+_T1_DIGIT = ("Work from right to left by columns. For multiplication use digit products and "
+             "carry; for subtraction use borrow. For compound expressions first evaluate the "
+             "parenthesized or multiplication operation. For each operation write the "
+             "expression, then digit,carry (or digit,borrow) pairs from right to left separated "
+             "by spaces, then -> result. Keep working concise.")
+_T2_PP = ("Use standard order of operations. Write one step per line in the form a op b = c. "
+          "When both factors of a multiplication have two or more digits, split the second "
+          "factor by place value, multiply each part, then add the partial products.")
+
+TEMPLATES.update({
+    "t1_digit": lambda expr: [{"role": "user", "content":
+        f"Calculate {expr}. {_T1_DIGIT} End with a separate line FINAL: followed by the integer answer."}],
+    "t2_pp": lambda expr: [{"role": "user", "content":
+        f"Calculate {expr}. {_T2_PP} End with a separate line FINAL: followed by the integer answer."}],
+})
+
 DEFAULT_TEMPLATE = "v1_zeroshot"
 
 
