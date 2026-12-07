@@ -27,7 +27,9 @@ bash scripts/hpc/train_bg.sh grpo_from_sft_pp --init-adapter checkpoints/sft_pp/
   --difficulties hard --guard-n 150 --num-generations 8 --prompts-per-step 8 \
   --reward step_check --beta 0 --lr 5e-6 --epochs 3 --eval-every 20 --save-every 20
 # 3. paired comparison and submission
-python scripts/compare_runs.py ...   # see its --help
+python scripts/evaluate.py --adapter checkpoints/sft_digit/best --run-name sft_digit_val
+python scripts/evaluate.py --adapter checkpoints/sft_pp/best    --run-name sft_pp_val
+python scripts/compare_runs.py outputs/sft_digit_val outputs/sft_pp_val
 python scripts/predict.py --adapter checkpoints/<run>/<ckpt> --out submissions/<run>.csv
 ```
 `sft_digit` should land near 0.937; if it does not, our port differs from theirs and the A/B is void.
