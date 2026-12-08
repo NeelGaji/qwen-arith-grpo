@@ -120,9 +120,8 @@ def main():
     answers = train["answer"].astype(int).tolist()
     if args.synthetic:
         # Exclude every validation AND test expression so no held-out question is trained on.
-        held = set(val["expression"])
-        if os.path.exists(os.path.join(args.data_dir, "test.csv")):
-            held |= set(load_split(args.data_dir, "test")["expression"])
+        from arith.data import held_out_expressions
+        held = held_out_expressions(args.data_dir)
         diffs = args.synthetic_difficulty.split(",")
         src = train[train["difficulty"].isin(diffs)]["expression"].tolist()
         syn = synth_expressions(src, args.synthetic, seed=args.seed, exclude=held)

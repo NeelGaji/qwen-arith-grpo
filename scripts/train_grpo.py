@@ -131,9 +131,8 @@ def main():
                                                        random_state=args.seed)])
     if args.synthetic:
         from arith.traces import _post_order, synth_expressions
-        held = set(load_split(args.data_dir, "validation")["expression"])
-        if os.path.exists(os.path.join(args.data_dir, "test.csv")):
-            held |= set(load_split(args.data_dir, "test")["expression"])
+        from arith.data import held_out_expressions
+        held = held_out_expressions(args.data_dir)
         src = train[train["difficulty"].isin(diffs)]["expression"].tolist()
         syn = synth_expressions(src, args.synthetic, seed=args.seed + 1, exclude=held)
         main_rows = pd.concat([main_rows, pd.DataFrame({
