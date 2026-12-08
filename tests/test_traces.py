@@ -32,3 +32,25 @@ def test_synth_same_shapes_and_excludes():
     out = synth_expressions(train, 50, seed=1, exclude={"50 * 70 - 30"})
     assert len(set(out)) == 50 and not set(out) & set(train)
     assert {shape_of(e) for e in out} <= {shape_of(e) for e in train}
+
+
+def test_pp_sub_splits_final_subtraction():
+    from arith.traces import pp_sub_trace
+    assert pp_sub_trace("78 * 97 - 68", 7498).endswith(
+        "7566 - 68 = 7400 + 166 - 68\n166 - 68 = 98\n7400 + 98 = 7498\nFINAL: 7498")
+    assert pp_sub_trace("47 * 70 - 90", 3200) == (
+        "47 * 70 = 3290\n3290 - 90 = 3200 + 90 - 90\n90 - 90 = 0\n3200 + 0 = 3200\nFINAL: 3200")
+    # small subtractions are unchanged
+    assert pp_sub_trace("(43 - 17) * 6") == "43 - 17 = 26\n26 * 6 = 156\nFINAL: 156"
+    import random
+    rng = random.Random(0)
+    for _ in range(2000):
+        a, b, c = rng.randint(10, 99), rng.randint(10, 99), rng.randint(10, 99)
+        t = pp_sub_trace(f"{a} * {b} - {c}")
+        assert t.endswith(f"FINAL: {a * b - c}")
+        for line in t.splitlines()[:-1]:
+            lhs, rhs = line.split(" = ")
+            if " + " in rhs and "*" not in rhs:
+                continue
+            if "*" not in lhs or "+" not in rhs:
+                assert eval(lhs) == int(rhs), line

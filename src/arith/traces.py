@@ -136,7 +136,33 @@ def answer_only(expr, answer=None):
     return f"FINAL: {value}"
 
 
-TRACES = {"digit": digit_trace, "pp": pp_trace, "answer": answer_only}
+def _sub_split_lines(a, b, r):
+    """7566 - 68 -> 7400 + 166 - 68 | 166 - 68 = 98 | 7400 + 98 = 7498.
+
+    Keeps the subtraction to <=3 digits (what the model does at ~100% on val easy) and turns
+    the thousands/hundreds into a plain addition. Both pp_syn val misses were borrows here:
+    7566 - 68 -> 7598 and 3290 - 90 -> 3100."""
+    hi, lo = a - a % 100, a % 100
+    if lo < b:
+        hi, lo = hi - 100, lo + 100
+    return [f"{a} - {b} = {hi} + {lo} - {b}", f"{lo} - {b} = {lo - b}", f"{hi} + {lo - b} = {r}"]
+
+
+def pp_sub_trace(expr, answer=None):
+    """pp, plus a place-value split of any subtraction a - b with a >= 100 and 10 <= b < 100."""
+    steps, value = _post_order(expr)
+    if answer is not None:
+        assert value == int(answer), (expr, value, answer)
+    lines = []
+    for a, op, b, r in steps:
+        if op == "-" and a >= 100 and 10 <= b < 100 and a - a % 100 - (100 if a % 100 < b else 0) > 0:
+            lines += _sub_split_lines(a, b, r)
+        else:
+            lines += _pp_lines(a, op, b, r)
+    return "\n".join(lines + [f"FINAL: {value}"])
+
+
+TRACES = {"digit": digit_trace, "pp": pp_trace, "pp_sub": pp_sub_trace, "answer": answer_only}
 
 
 # ---- synthetic expressions ------------------------------------------------------------
