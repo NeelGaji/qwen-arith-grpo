@@ -59,6 +59,7 @@ def lora_config(preset, dropout):
 
 
 def val_eval(tok, model, val, template, step, out_path, bs=64):
+    assert tok.padding_side == "left", "batched generation needs left padding"
     was_training = model.training
     model.eval()
     model.config.use_cache = True
@@ -130,6 +131,7 @@ def main():
         args.epochs = 1
 
     tok = AutoTokenizer.from_pretrained(gen_mod.BASE_MODEL)
+    tok.padding_side = "left"  # batched greedy val eval; training uses its own collator
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     records, max_len = [], 0
