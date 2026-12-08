@@ -101,6 +101,9 @@ def main():
                     help="extra generated expressions (same shapes/ranges as train), added once to the SFT set")
     ap.add_argument("--synthetic-difficulty", default="hard",
                     help="comma list of difficulties whose shapes are sampled for --synthetic")
+    ap.add_argument("--dtype", default="auto", choices=["auto", "bf16", "fp16", "fp32"],
+                    help="base-model dtype; auto = bf16 on A100, fp32 on T4. Use fp16 on a T4 (Colab): "
+                         "fp16 base + fp32 adapters with AMP, as in the teammate's T4 run")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--smoke", action="store_true")
     args = ap.parse_args()
@@ -158,7 +161,8 @@ def main():
         return {"input_ids": torch.tensor(ids), "labels": torch.tensor(lab),
                 "attention_mask": torch.tensor(mask)}
 
-    model = AutoModelForCausalLM.from_pretrained(gen_mod.BASE_MODEL, dtype=pick_dtype("auto"))
+    dtype = pick_dtype(args.dtype)
+    model = AutoModelForCausalLM.from_pretrained(gen_mod.BASE_MODEL, dtype=dtype)
     model = get_peft_model(model, lora_config(args.lora, args.lora_dropout))
     for n, p in model.named_parameters():
         if p.requires_grad:
@@ -181,12 +185,12 @@ def main():
             tok.save_pretrained(d)
             val_eval(tok, model, val, args.template, e, hist_path)
 
-    bf16 = torch.cuda.is_available() and torch.cuda.is_bf16_supported()
+    bf16, fp16 = dtype == torch.bfloat16, dtype == torch.float16
     targs = TrainingArguments(
         output_dir=os.path.join(out, "trainer"), num_train_epochs=args.epochs,
         per_device_train_batch_size=args.batch, gradient_accumulation_steps=args.accum,
         learning_rate=args.lr, lr_scheduler_type="cosine", weight_decay=0.01, **_warmup(0.05),
-        bf16=bf16, logging_steps=25, save_strategy="epoch", save_total_limit=1,
+        bf16=bf16, fp16=fp16, logging_steps=25, save_strategy="epoch", save_total_limit=1,
         report_to="none", seed=args.seed, remove_unused_columns=False,
         use_cpu=not torch.cuda.is_available())
     trainer = Trainer(model=model, args=targs, train_dataset=Dataset.from_list(records),
@@ -203,9 +207,17 @@ def main():
         hist[r["epoch"]] = r  # last record per epoch wins (resumes)
     best = max(sorted(hist.values(), key=lambda r: r["epoch"]), key=lambda r: r["val_acc"])
     link = os.path.join(out, "best")
-    if os.path.islink(link) or os.path.exists(link):
+    if os.path.islink(link) or os.path.isfile(link):
         os.remove(link)
-    os.symlink(f"epoch-{best['epoch']}", link)
+    elif os.path.isdir(link):
+        import shutil
+        shutil.rmtree(link)
+    try:
+        os.symlink(f"epoch-{best['epoch']}", link)
+    except OSError:  # Google Drive has no symlinks: copy instead
+        import shutil
+        shutil.copytree(os.path.join(out, f"epoch-{best['epoch']}"), link)
+        shutil.copy(os.path.join(out, "run_args.json"), link)
     json.dump({"best": best, "trainable_params": n_train,
                "train_seconds_this_session": round(time.time() - t0, 1),
                "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu"},
