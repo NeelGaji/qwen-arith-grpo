@@ -46,6 +46,14 @@ LORA_PRESETS = {
 }
 
 
+def _warmup(ratio):
+    """transformers 5 dropped warmup_ratio; there warmup_steps takes a float < 1 as a ratio."""
+    import inspect
+    if "warmup_ratio" in inspect.signature(TrainingArguments.__init__).parameters:
+        return {"warmup_ratio": ratio}
+    return {"warmup_steps": ratio}
+
+
 def lora_config(preset, dropout):
     return LoraConfig(task_type="CAUSAL_LM", lora_dropout=dropout, bias="none", **LORA_PRESETS[preset])
 
@@ -175,7 +183,7 @@ def main():
     targs = TrainingArguments(
         output_dir=os.path.join(out, "trainer"), num_train_epochs=args.epochs,
         per_device_train_batch_size=args.batch, gradient_accumulation_steps=args.accum,
-        learning_rate=args.lr, warmup_ratio=0.05, lr_scheduler_type="cosine", weight_decay=0.01,
+        learning_rate=args.lr, lr_scheduler_type="cosine", weight_decay=0.01, **_warmup(0.05),
         bf16=bf16, logging_steps=25, save_strategy="epoch", save_total_limit=1,
         report_to="none", seed=args.seed, remove_unused_columns=False,
         use_cpu=not torch.cuda.is_available())
