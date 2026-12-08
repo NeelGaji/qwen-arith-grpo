@@ -12,3 +12,14 @@ def load_split(data_dir: str, split: str) -> pd.DataFrame:
     if "answer" in df.columns:
         df["answer"] = df["answer"].astype(int)
     return df
+
+
+def held_out_expressions(data_dir):
+    """Every val/test expression plus generated eval sets: never train on these."""
+    import glob
+    import os
+    held = set(load_split(data_dir, "validation")["expression"])
+    for path in [os.path.join(data_dir, "test.csv")] + glob.glob(os.path.join(data_dir, "synth_eval_*.csv")):
+        if os.path.exists(path):
+            held |= set(pd.read_csv(path)["expression"])
+    return held
