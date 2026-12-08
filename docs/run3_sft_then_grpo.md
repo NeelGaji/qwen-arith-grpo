@@ -26,6 +26,8 @@ cat checkpoints/sft_*/val_history.jsonl
 bash scripts/hpc/train_bg.sh grpo_from_sft_pp --init-adapter checkpoints/sft_pp/best \
   --difficulties hard --guard-n 150 --num-generations 8 --prompts-per-step 8 \
   --reward step_check --beta 0 --lr 5e-6 --epochs 3 --eval-every 20 --save-every 20
+# 2b. if most groups are saturated (frac_reward_zero_std > ~0.7 in the log), add fresh hard prompts:
+#     ... same line ... --synthetic 1500
 # 3. paired comparison and submission
 python scripts/evaluate.py --adapter checkpoints/sft_digit/best --run-name sft_digit_val
 python scripts/evaluate.py --adapter checkpoints/sft_pp/best    --run-name sft_pp_val

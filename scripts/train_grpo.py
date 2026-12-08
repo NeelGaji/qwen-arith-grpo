@@ -110,6 +110,9 @@ def main():
     ap.add_argument("--save-every", type=int, default=20)
     ap.add_argument("--eval-every", type=int, default=20)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--synthetic", type=int, default=0,
+                    help="add N generated prompts with the shapes/ranges of --difficulties train rows "
+                         "(never a val/test expression); fresh hard prompts keep groups from saturating")
     ap.add_argument("--smoke", action="store_true", help="tiny run to check the pipeline")
     args = ap.parse_args()
 
@@ -126,6 +129,16 @@ def main():
         pool = train[train["difficulty"].isin(args.guard.split(",")) & ~train["difficulty"].isin(diffs)]
         main_rows = pd.concat([main_rows, pool.sample(n=min(args.guard_n, len(pool)),
                                                        random_state=args.seed)])
+    if args.synthetic:
+        from arith.traces import _post_order, synth_expressions
+        held = set(load_split(args.data_dir, "validation")["expression"])
+        if os.path.exists(os.path.join(args.data_dir, "test.csv")):
+            held |= set(load_split(args.data_dir, "test")["expression"])
+        src = train[train["difficulty"].isin(diffs)]["expression"].tolist()
+        syn = synth_expressions(src, args.synthetic, seed=args.seed + 1, exclude=held)
+        main_rows = pd.concat([main_rows, pd.DataFrame({
+            "id": [f"syn_{i:05d}" for i in range(len(syn))], "expression": syn,
+            "difficulty": f"syn_{diffs[0]}", "answer": [_post_order(e)[1] for e in syn]})])
     train = main_rows.reset_index(drop=True)
     print(f"train rows: {len(train)}  {train['difficulty'].value_counts().to_dict()}", flush=True)
     val = load_split(args.data_dir, "validation")
