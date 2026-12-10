@@ -1,0 +1,8 @@
+{
+  "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/sft/checkpoint-1356",
+  "all": 0.9966666666666667,
+  "easy": 1.0,
+  "medium": 0.99,
+  "hard": 1.0,
+  "mul_sub": 1.0
+}

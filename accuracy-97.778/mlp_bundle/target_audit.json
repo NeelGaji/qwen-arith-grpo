@@ -1,0 +1,6 @@
+{
+  "unique_train": 1800,
+  "exposures": 1800,
+  "max_target_tokens": 109,
+  "max_prompt_tokens": 118
+}

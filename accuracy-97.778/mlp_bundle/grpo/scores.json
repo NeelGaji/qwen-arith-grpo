@@ -1,0 +1,50 @@
+[
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/grpo/checkpoint-100",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/grpo/checkpoint-200",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/grpo/checkpoint-300",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/grpo/checkpoint-400",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/grpo/checkpoint-500",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  },
+  {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/grpo/checkpoint-600",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  }
+]

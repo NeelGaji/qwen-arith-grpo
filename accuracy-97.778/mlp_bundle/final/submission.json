@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "test_0000",
+    "prediction": 45,
+    "completion": "62-17: 5,1 4,0 -> 45\nFINAL: 45"
+  },
+  {
+    "id": "test_0001",
+    "prediction": 216,
+    "completion": "36*6: 6,3 1,2 -> 216\nFINAL: 216"
+  },
+  {
+    "id": "test_0002",
+    "prediction": 32,
+    "completion": "41-25: 6,1 1,0 -> 16\n16*2: 2,1 3,0 -> 32\nFINAL: 32"
+  },
+  {
+    "id": "test_0003",
+    "prediction": 71,
+    "completion": "21+50: 1,0 7,0 -> 71\nFINAL: 71"
+  },
+  {
+    "id": "test_0004",
+    "prediction": 83,
+    "completion": "98-15: 3,0 8,0 -> 83\nFINAL: 83"
+  },
+  {
+    "id": "test_0005",
+    "prediction": 6,
+    "completion": "79-73: 6,0 0,0 -> 6\nFINAL: 6"
+  },
+  {
+    "id": "test_0006",
+    "prediction": 24,
+    "completion": "90-84: 6,1 0,0 -> 6\n6*4: 4,2 -> 24\nFINAL: 24"
+  },
+  {
+    "id": "test_0007",
+    "prediction": 126,
+    "completion": "27+99: 6,1 2,1 -> 126\nFINAL: 126"
+  },
+  {
+    "id": "test_0008",
+    "prediction": 1152,
+    "completion": "21*8: 8,0 6,1 -> 168\n21*5: 5,0 0,1 -> 105\n168+1050: 8,0 1,1 2,0 1,0 -> 1218\n1218-66: 2,0 5,1 1,0 1,0 -> 1152\nFINAL: 1152"
+  },
+  {
+    "id": "test_0009",
+    "prediction": 105,
+    "completion": "2*3: 6,0 -> 6\n99+6: 5,1 0,1 -> 105\nFINAL: 105"
+  },
+  {
+    "id": "test_0010",
+    "prediction": 113,
+    "completion": "7*8: 6,5 -> 56\n57+56: 3,1 1,1 -> 113\nFINAL: 113"
+  },
+  {
+    "id": "test_0011",
+    "prediction": 56,
+    "completion": "2*3: 6,0 -> 6\n50+6: 6,0 5,0 -> 56\nFINAL: 56"
+  },
+  {
+    "id": "test_0012",
+    "prediction": 140,
+    "completion": "54+86: 0,1 4,1 -> 140\nFINAL: 140"
+  },
+  {
+    "id": "test_0013",
+    "prediction": 1953,
+    "completion": "35*8: 0,4 8,2 -> 280\n35*5: 5,2 7,1 -> 175\n280+1750: 0,0 3,1 0,1 2,0 -> 2030\n2030-77: 3,1 6,1 9,1 1,0 -> 1953\nFINAL: 1953"
+  },
+  {
+    "id": "test_0014",
+    "prediction": 24,
+    "completion": "85-61: 4,0 2,0 -> 24\nFINAL: 24"
+  },
+  {
+    "id": "test_0015",
+    "prediction": 534,
+    "completion": "89*6: 4,5 3,5 -> 534\nFINAL: 534"
+  },
+  {
+    "id": "test_0016",
+    "prediction": 20,
+    "completion": "99-79: 0,0 2,0 -> 20\nFINAL: 20"
+  },
+  {
+    "id": "test_0017",
+    "prediction": 104,
+    "completion": "19+85: 4,1 0,1 -> 104\nFINAL: 104"
+  },
+  {
+    "id": "test_0018",
+    "prediction": 16,
+    "completion": "62-46: 6,1 1,0 -> 16\nFINAL: 16"
+  },
+  {
+    "id": "test_0019",
+    "prediction": 124,
+    "completion": "61+63: 4,0 2,1 -> 124\nFINAL: 124"
+  },
+  {
+    "id": "test_0020",
+    "prediction": 101,
+    "completion": "2*8: 6,1 -> 16\n85+16: 1,1 0,1 -> 101\nFINAL: 101"
+  },
+  {
+    "id": "test_0021",
+    "prediction": 82,
+    "completion": "24+58: 2,1 8,0 -> 82\nFINAL: 82"
+  },
+  {
+    "id": "test_0022",
+    "prediction": 15,
+    "completion": "48-33: 5,0 1,0 -> 15\nFINAL: 15"
+  },
+  {
+    "id": "test_0023",
+    "prediction": 108,
+    "completion": "22+86: 8,0 0,1 -> 108\nFINAL: 108"
+  },
+  {
+    "id": "test_0024",
+    "prediction": 1502,
+    "completion": "17*0: 0,0 0,0 -> 0\n17*9: 3,6 5,1 -> 153\n0+1530: 0,0 3,0 5,0 1,0 -> 1530\n1530-28: 2,1 0,0 5,0 1,0 -> 1502\nFINAL: 1502"
+  },
+  {
+    "id": "test_0025",
+    "prediction": 109,
+    "completion": "36+73: 9,0 0,1 -> 109\nFINAL: 109"
+  },
+  {
+    "id": "test_0026",
+    "prediction": 210,
+    "completion": "94-64: 0,0 3,0 -> 30\n30*7: 0,0 1,2 -> 210\nFINAL: 210"
+  },
+  {
+    "id": "test_0027",
+    "prediction": 57,
+    "completion": "83-26: 7,1 5,0 -> 57\nFINAL: 57"
+  },
+  {
+    "id": "test_0028",
+    "prediction": 400,
+    "completion": "62-12: 0,0 5,0 -> 50\n50*8: 0,0 0,4 -> 400\nFINAL: 400"
+  },
+  {
+    "id": "test_0029",
+    "prediction": 31,
+    "completion": "94-63: 1,0 3,0 -> 31\nFINAL: 31"
+  },
+  {
+    "id": "test_0030",
+    "prediction": 124,
+    "completion": "92-61: 1,0 3,0 -> 31\n31*4: 4,0 2,1 -> 124\nFINAL: 124"
+  },
+  {
+    "id": "test_0031",
+    "prediction": 171,
+    "completion": "19*9: 1,8 7,1 -> 171\nFINAL: 171"
+  },
+  {
+    "id": "test_0032",
+    "prediction": 22,
+    "completion": "76-54: 2,0 2,0 -> 22\nFINAL: 22"
+  },
+  {
+    "id": "test_0033",
+    "prediction": 66,
+    "completion": "68-57: 1,0 1,0 -> 11\n11*6: 6,0 6,0 -> 66\nFINAL: 66"
+  },
+  {
+    "id": "test_0034",
+    "prediction": 324,
+    "completion": "81*4: 4,0 2,3 -> 324\nFINAL: 324"
+  },
+  {
+    "id": "test_0035",
+    "prediction": 9,
+    "completion": "19-10: 9,0 0,0 -> 9\nFINAL: 9"
+  },
+  {
+    "id": "test_0036",
+    "prediction": 6214,
+    "completion": "70*9: 0,0 3,6 -> 630\n70*8: 0,0 6,5 -> 560\n630+5600: 0,0 3,0 2,1 6,0 -> 6230\n6230-16: 4,1 1,0 2,0 6,0 -> 6214\nFINAL: 6214"
+  },
+  {
+    "id": "test_0037",
+    "prediction": 104,
+    "completion": "37+67: 4,1 0,1 -> 104\nFINAL: 104"
+  },
+  {
+    "id": "test_0038",
+    "prediction": 30,
+    "completion": "90-60: 0,0 3,0 -> 30\nFINAL: 30"
+  },
+  {
+    "id": "test_0039",
+    "prediction": 27,
+    "completion": "59-32: 7,0 2,0 -> 27\nFINAL: 27"
+  },
+  {
+    "id": "test_0040",
+    "prediction": 94,
+    "completion": "44+50: 4,0 9,0 -> 94\nFINAL: 94"
+  },
+  {
+    "id": "test_0041",
+    "prediction": 423,
+    "completion": "84-37: 7,1 4,0 -> 47\n47*9: 3,6 2,4 -> 423\nFINAL: 423"
+  },
+  {
+    "id": "test_0042",
+    "prediction": 88,
+    "completion": "40+48: 8,0 8,0 -> 88\nFINAL: 88"
+  },
+  {
+    "id": "test_0043",
+    "prediction": 5,
+    "completion": "74-73: 1,0 0,0 -> 1\n1*5: 5,0 -> 5\nFINAL: 5"
+  },
+  {
+    "id": "test_0044",
+    "prediction": 102,
+    "completion": "28-11: 7,0 1,0 -> 17\n17*6: 2,4 0,1 -> 102\nFINAL: 102"
+  },
+  {
+    "id": "test_0045",
+    "prediction": 134,
+    "completion": "35+99: 4,1 3,1 -> 134\nFINAL: 134"
+  },
+  {
+    "id": "test_0046",
+    "prediction": 315,
+    "completion": "72-27: 5,1 4,0 -> 45\n45*7: 5,3 1,3 -> 315\nFINAL: 315"
+  },
+  {
+    "id": "test_0047",
+    "prediction": 31,
+    "completion": "59-28: 1,0 3,0 -> 31\nFINAL: 31"
+  },
+  {
+    "id": "test_0048",
+    "prediction": 27,
+    "completion": "3*3: 9,0 -> 9\n18+9: 7,1 2,0 -> 27\nFINAL: 27"
+  },
+  {
+    "id": "test_0049",
+    "prediction": 37,
+    "completion": "75-38: 7,1 3,0 -> 37\nFINAL: 37"
+  },
+  {
+    "id": "test_0050",
+    "prediction": 89,
+    "completion": "2*5: 0,1 -> 10\n79+10: 9,0 8,0 -> 89\nFINAL: 89"
+  },
+  {
+    "id": "test_0051",
+    "prediction": 5788,
+    "completion": "67*7: 9,4 6,4 -> 469\n67*8: 6,5 3,5 -> 536\n469+5360: 9,0 2,1 8,0 5,0 -> 5829\n5829-41: 8,0 8,1 7,0 5,0 -> 5788\nFINAL: 5788"
+  },
+  {
+    "id": "test_0052",
+    "prediction": 32,
+    "completion": "3*7: 1,2 -> 21\n11+21: 2,0 3,0 -> 32\nFINAL: 32"
+  },
+  {
+    "id": "test_0053",
+    "prediction": 2057,
+    "completion": "44*9: 6,3 9,3 -> 396\n44*4: 6,1 7,1 -> 176\n396+1760: 6,0 5,1 1,1 2,0 -> 2156\n2156-99: 7,1 5,1 0,0 2,0 -> 2057\nFINAL: 2057"
+  },
+  {
+    "id": "test_0054",
+    "prediction": 1570,
+    "completion": "20*0: 0,0 0,0 -> 0\n20*8: 0,0 6,1 -> 160\n0+1600: 0,0 0,0 6,0 1,0 -> 1600\n1600-30: 0,0 7,1 5,0 1,0 -> 1570\nFINAL: 1570"
+  },
+  {
+    "id": "test_0055",
+    "prediction": 104,
+    "completion": "33+71: 4,0 0,1 -> 104\nFINAL: 104"
+  },
+  {
+    "id": "test_0056",
+    "prediction": 55,
+    "completion": "2*7: 4,1 -> 14\n41+14: 5,0 5,0 -> 55\nFINAL: 55"
+  },
+  {
+    "id": "test_0057",
+    "prediction": 6,
+    "completion": "70-67: 3,1 0,0 -> 3\n3*2: 6,0 -> 6\nFINAL: 6"
+  },
+  {
+    "id": "test_0058",
+    "prediction": 244,
+    "completion": "96-35: 1,0 6,0 -> 61\n61*4: 4,0 4,2 -> 244\nFINAL: 244"
+  },
+  {
+    "id": "test_0059",
+    "prediction": 5556,
+    "completion": "69*1: 9,0 6,0 -> 69\n69*8: 2,7 5,5 -> 552\n69+5520: 9,0 8,0 5,0 5,0 -> 5589\n5589-33: 6,0 5,0 5,0 5,0 -> 5556\nFINAL: 5556"
+  },
+  {
+    "id": "test_0060",
+    "prediction": 387,
+    "completion": "43*9: 7,2 8,3 -> 387\nFINAL: 387"
+  },
+  {
+    "id": "test_0061",
+    "prediction": 117,
+    "completion": "13*9: 7,2 1,1 -> 117\nFINAL: 117"
+  },
+  {
+    "id": "test_0062",
+    "prediction": 133,
+    "completion": "81-62: 9,1 1,0 -> 19\n19*7: 3,6 3,1 -> 133\nFINAL: 133"
+  },
+  {
+    "id": "test_0063",
+    "prediction": 110,
+    "completion": "21+89: 0,1 1,1 -> 110\nFINAL: 110"
+  },
+  {
+    "id": "test_0064",
+    "prediction": 300,
+    "completion": "60*5: 0,0 0,3 -> 300\nFINAL: 300"
+  },
+  {
+    "id": "test_0065",
+    "prediction": 6843,
+    "completion": "72*6: 2,1 3,4 -> 432\n72*9: 8,1 4,6 -> 648\n432+6480: 2,0 1,1 9,0 6,0 -> 6912\n6912-69: 3,1 4,1 8,0 6,0 -> 6843\nFINAL: 6843"
+  },
+  {
+    "id": "test_0066",
+    "prediction": 86,
+    "completion": "19+67: 6,1 8,0 -> 86\nFINAL: 86"
+  },
+  {
+    "id": "test_0067",
+    "prediction": 1,
+    "completion": "42-41: 1,0 0,0 -> 1\nFINAL: 1"
+  },
+  {
+    "id": "test_0068",
+    "prediction": 93,
+    "completion": "28+65: 3,1 9,0 -> 93\nFINAL: 93"
+  },
+  {
+    "id": "test_0069",
+    "prediction": 292,
+    "completion": "73*4: 2,1 9,2 -> 292\nFINAL: 292"
+  },
+  {
+    "id": "test_0070",
+    "prediction": 114,
+    "completion": "33+81: 4,0 1,1 -> 114\nFINAL: 114"
+  },
+  {
+    "id": "test_0071",
+    "prediction": 4509,
+    "completion": "67*8: 6,5 3,5 -> 536\n67*6: 2,4 6,3 -> 402\n536+4020: 6,0 5,0 5,0 4,0 -> 4556\n4556-47: 9,1 0,0 5,0 4,0 -> 4509\nFINAL: 4509"
+  },
+  {
+    "id": "test_0072",
+    "prediction": 26,
+    "completion": "47-21: 6,0 2,0 -> 26\nFINAL: 26"
+  },
+  {
+    "id": "test_0073",
+    "prediction": 25,
+    "completion": "75-50: 5,0 2,0 -> 25\nFINAL: 25"
+  },
+  {
+    "id": "test_0074",
+    "prediction": 54,
+    "completion": "98-44: 4,0 5,0 -> 54\nFINAL: 54"
+  },
+  {
+    "id": "test_0075",
+    "prediction": 116,
+    "completion": "58*2: 6,1 1,1 -> 116\nFINAL: 116"
+  },
+  {
+    "id": "test_0076",
+    "prediction": 64,
+    "completion": "6*7: 2,4 -> 42\n22+42: 4,0 6,0 -> 64\nFINAL: 64"
+  },
+  {
+    "id": "test_0077",
+    "prediction": 60,
+    "completion": "15*4: 0,2 6,0 -> 60\nFINAL: 60"
+  },
+  {
+    "id": "test_0078",
+    "prediction": 113,
+    "completion": "38+75: 3,1 1,1 -> 113\nFINAL: 113"
+  },
+  {
+    "id": "test_0079",
+    "prediction": 151,
+    "completion": "6*9: 4,5 -> 54\n97+54: 1,1 5,1 -> 151\nFINAL: 151"
+  },
+  {
+    "id": "test_0080",
+    "prediction": 3638,
+    "completion": "54*8: 2,3 3,4 -> 432\n54*6: 4,2 2,3 -> 324\n432+3240: 2,0 7,0 6,0 3,0 -> 3672\n3672-34: 8,1 3,0 6,0 3,0 -> 3638\nFINAL: 3638"
+  },
+  {
+    "id": "test_0081",
+    "prediction": 145,
+    "completion": "71+74: 5,0 4,1 -> 145\nFINAL: 145"
+  },
+  {
+    "id": "test_0082",
+    "prediction": 59,
+    "completion": "76-17: 9,1 5,0 -> 59\nFINAL: 59"
+  },
+  {
+    "id": "test_0083",
+    "prediction": 132,
+    "completion": "6*6: 6,3 -> 36\n96+36: 2,1 3,1 -> 132\nFINAL: 132"
+  },
+  {
+    "id": "test_0084",
+    "prediction": 92,
+    "completion": "2*5: 0,1 -> 10\n82+10: 2,0 9,0 -> 92\nFINAL: 92"
+  },
+  {
+    "id": "test_0085",
+    "prediction": 2566,
+    "completion": "32*1: 2,0 3,0 -> 32\n32*8: 6,1 5,2 -> 256\n32+2560: 2,0 9,0 5,0 2,0 -> 2592\n2592-26: 6,1 6,0 5,0 2,0 -> 2566\nFINAL: 2566"
+  },
+  {
+    "id": "test_0086",
+    "prediction": 34,
+    "completion": "50-16: 4,1 3,0 -> 34\nFINAL: 34"
+  },
+  {
+    "id": "test_0087",
+    "prediction": 395,
+    "completion": "79*5: 5,4 9,3 -> 395\nFINAL: 395"
+  },
+  {
+    "id": "test_0088",
+    "prediction": 252,
+    "completion": "28*9: 2,7 1,2 -> 252\nFINAL: 252"
+  },
+  {
+    "id": "test_0089",
+    "prediction": 217,
+    "completion": "31*7: 7,0 1,2 -> 217\nFINAL: 217"
+  },
+  {
+    "id": "test_0090",
+    "prediction": 174,
+    "completion": "76+98: 4,1 7,1 -> 174\nFINAL: 174"
+  },
+  {
+    "id": "test_0091",
+    "prediction": 72,
+    "completion": "6*9: 4,5 -> 54\n18+54: 2,1 7,0 -> 72\nFINAL: 72"
+  },
+  {
+    "id": "test_0092",
+    "prediction": 92,
+    "completion": "4*5: 0,2 -> 20\n72+20: 2,0 9,0 -> 92\nFINAL: 92"
+  },
+  {
+    "id": "test_0093",
+    "prediction": 70,
+    "completion": "2*3: 6,0 -> 6\n64+6: 0,1 7,0 -> 70\nFINAL: 70"
+  },
+  {
+    "id": "test_0094",
+    "prediction": 113,
+    "completion": "9*9: 1,8 -> 81\n32+81: 3,0 1,1 -> 113\nFINAL: 113"
+  },
+  {
+    "id": "test_0095",
+    "prediction": 5762,
+    "completion": "62*4: 8,0 4,2 -> 248\n62*9: 8,1 5,5 -> 558\n248+5580: 8,0 2,1 8,0 5,0 -> 5828\n5828-66: 2,0 6,1 7,0 5,0 -> 5762\nFINAL: 5762"
+  },
+  {
+    "id": "test_0096",
+    "prediction": 196,
+    "completion": "90-41: 9,1 4,0 -> 49\n49*4: 6,3 9,1 -> 196\nFINAL: 196"
+  },
+  {
+    "id": "test_0097",
+    "prediction": 5769,
+    "completion": "72*1: 2,0 7,0 -> 72\n72*8: 6,1 5,5 -> 576\n72+5760: 2,0 3,1 6,0 5,0 -> 5832\n5832-73: 9,1 6,1 5,0 5,0 -> 5769\nFINAL: 5769"
+  },
+  {
+    "id": "test_0098",
+    "prediction": 10,
+    "completion": "58-48: 0,0 1,0 -> 10\nFINAL: 10"
+  },
+  {
+    "id": "test_0099",
+    "prediction": 162,
+    "completion": "18*9: 2,7 6,1 -> 162\nFINAL: 162"
+  },
+  {
+    "id": "test_0100",
+    "prediction": 128,
+    "completion": "52+76: 8,0 2,1 -> 128\nFINAL: 128"
+  },
+  {
+    "id": "test_0101",
+    "prediction": 531,
+    "completion": "59*9: 1,8 3,5 -> 531\nFINAL: 531"
+  },
+  {
+    "id": "test_0102",
+    "prediction": 6724,
+    "completion": "77*8: 6,5 1,6 -> 616\n77*8: 6,5 1,6 -> 616\n616+6160: 6,0 7,0 7,0 6,0 -> 6776\n6776-52: 4,0 2,0 7,0 6,0 -> 6724\nFINAL: 6724"
+  },
+  {
+    "id": "test_0103",
+    "prediction": 48,
+    "completion": "15+33: 8,0 4,0 -> 48\nFINAL: 48"
+  },
+  {
+    "id": "test_0104",
+    "prediction": 43,
+    "completion": "3*7: 1,2 -> 21\n22+21: 3,0 4,0 -> 43\nFINAL: 43"
+  },
+  {
+    "id": "test_0105",
+    "prediction": 171,
+    "completion": "77-58: 9,1 1,0 -> 19\n19*9: 1,8 7,1 -> 171\nFINAL: 171"
+  },
+  {
+    "id": "test_0106",
+    "prediction": 2880,
+    "completion": "32*3: 6,0 9,0 -> 96\n32*9: 8,1 8,2 -> 288\n96+2880: 6,0 7,1 9,0 2,0 -> 2976\n2976-96: 0,0 8,1 8,0 2,0 -> 2880\nFINAL: 2880"
+  },
+  {
+    "id": "test_0107",
+    "prediction": 4053,
+    "completion": "47*8: 6,5 7,3 -> 376\n47*8: 6,5 7,3 -> 376\n376+3760: 6,0 3,1 1,1 4,0 -> 4136\n4136-83: 3,0 5,1 0,0 4,0 -> 4053\nFINAL: 4053"
+  },
+  {
+    "id": "test_0108",
+    "prediction": 1226,
+    "completion": "17*7: 9,4 1,1 -> 119\n17*7: 9,4 1,1 -> 119\n119+1190: 9,0 0,1 3,0 1,0 -> 1309\n1309-83: 6,0 2,1 2,0 1,0 -> 1226\nFINAL: 1226"
+  },
+  {
+    "id": "test_0109",
+    "prediction": 131,
+    "completion": "60+71: 1,0 3,1 -> 131\nFINAL: 131"
+  },
+  {
+    "id": "test_0110",
+    "prediction": 22,
+    "completion": "78-56: 2,0 2,0 -> 22\nFINAL: 22"
+  },
+  {
+    "id": "test_0111",
+    "prediction": 7532,
+    "completion": "84*0: 0,0 0,0 -> 0\n84*9: 6,3 5,7 -> 756\n0+7560: 0,0 6,0 5,0 7,0 -> 7560\n7560-28: 2,1 3,0 5,0 7,0 -> 7532\nFINAL: 7532"
+  },
+  {
+    "id": "test_0112",
+    "prediction": 648,
+    "completion": "72*9: 8,1 4,6 -> 648\nFINAL: 648"
+  },
+  {
+    "id": "test_0113",
+    "prediction": 444,
+    "completion": "74*6: 4,2 4,4 -> 444\nFINAL: 444"
+  },
+  {
+    "id": "test_0114",
+    "prediction": 2,
+    "completion": "85-83: 2,0 0,0 -> 2\nFINAL: 2"
+  },
+  {
+    "id": "test_0115",
+    "prediction": 42,
+    "completion": "83-76: 7,1 0,0 -> 7\n7*6: 2,4 -> 42\nFINAL: 42"
+  },
+  {
+    "id": "test_0116",
+    "prediction": 90,
+    "completion": "2*7: 4,1 -> 14\n76+14: 0,1 9,0 -> 90\nFINAL: 90"
+  },
+  {
+    "id": "test_0117",
+    "prediction": 256,
+    "completion": "78-14: 4,0 6,0 -> 64\n64*4: 6,1 7,2 -> 256\nFINAL: 256"
+  },
+  {
+    "id": "test_0118",
+    "prediction": 45,
+    "completion": "90-85: 5,1 0,0 -> 5\n5*9: 5,4 -> 45\nFINAL: 45"
+  },
+  {
+    "id": "test_0119",
+    "prediction": 28,
+    "completion": "32-28: 4,1 0,0 -> 4\n4*7: 8,2 -> 28\nFINAL: 28"
+  },
+  {
+    "id": "test_0120",
+    "prediction": 100,
+    "completion": "8*9: 2,7 -> 72\n28+72: 0,1 0,1 -> 100\nFINAL: 100"
+  },
+  {
+    "id": "test_0121",
+    "prediction": 74,
+    "completion": "3*5: 5,1 -> 15\n59+15: 4,1 7,0 -> 74\nFINAL: 74"
+  },
+  {
+    "id": "test_0122",
+    "prediction": 52,
+    "completion": "97-45: 2,0 5,0 -> 52\nFINAL: 52"
+  },
+  {
+    "id": "test_0123",
+    "prediction": 1984,
+    "completion": "34*1: 4,0 3,0 -> 34\n34*6: 4,2 0,2 -> 204\n34+2040: 4,0 7,0 0,0 2,0 -> 2074\n2074-90: 4,0 8,1 9,1 1,0 -> 1984\nFINAL: 1984"
+  },
+  {
+    "id": "test_0124",
+    "prediction": 243,
+    "completion": "27*9: 3,6 4,2 -> 243\nFINAL: 243"
+  },
+  {
+    "id": "test_0125",
+    "prediction": 3323,
+    "completion": "34*9: 6,3 0,3 -> 306\n34*9: 6,3 0,3 -> 306\n306+3060: 6,0 6,0 3,0 3,0 -> 3366\n3366-43: 3,0 2,0 3,0 3,0 -> 3323\nFINAL: 3323"
+  },
+  {
+    "id": "test_0126",
+    "prediction": 55,
+    "completion": "21+34: 5,0 5,0 -> 55\nFINAL: 55"
+  },
+  {
+    "id": "test_0127",
+    "prediction": 1385,
+    "completion": "38*8: 4,6 0,3 -> 304\n38*3: 4,2 1,1 -> 114\n304+1140: 4,0 4,0 4,0 1,0 -> 1444\n1444-59: 5,1 8,1 3,0 1,0 -> 1385\nFINAL: 1385"
+  },
+  {
+    "id": "test_0128",
+    "prediction": 313,
+    "completion": "10*0: 0,0 0,0 -> 0\n10*4: 0,0 4,0 -> 40\n0+400: 0,0 0,0 4,0 -> 400\n400-87: 3,1 5,1 3,0 -> 313\nFINAL: 313"
+  },
+  {
+    "id": "test_0129",
+    "prediction": 276,
+    "completion": "69*4: 6,3 7,2 -> 276\nFINAL: 276"
+  },
+  {
+    "id": "test_0130",
+    "prediction": 117,
+    "completion": "53+64: 7,0 1,1 -> 117\nFINAL: 117"
+  },
+  {
+    "id": "test_0131",
+    "prediction": 112,
+    "completion": "4*5: 0,2 -> 20\n92+20: 2,0 1,1 -> 112\nFINAL: 112"
+  },
+  {
+    "id": "test_0132",
+    "prediction": 3,
+    "completion": "47-44: 3,0 0,0 -> 3\nFINAL: 3"
+  },
+  {
+    "id": "test_0133",
+    "prediction": 84,
+    "completion": "41-20: 1,0 2,0 -> 21\n21*4: 4,0 8,0 -> 84\nFINAL: 84"
+  },
+  {
+    "id": "test_0134",
+    "prediction": 195,
+    "completion": "39*5: 5,4 9,1 -> 195\nFINAL: 195"
+  },
+  {
+    "id": "test_0135",
+    "prediction": 14,
+    "completion": "82-68: 4,1 1,0 -> 14\nFINAL: 14"
+  },
+  {
+    "id": "test_0136",
+    "prediction": 123,
+    "completion": "57-16: 1,0 4,0 -> 41\n41*3: 3,0 2,1 -> 123\nFINAL: 123"
+  },
+  {
+    "id": "test_0137",
+    "prediction": 145,
+    "completion": "59+86: 5,1 4,1 -> 145\nFINAL: 145"
+  },
+  {
+    "id": "test_0138",
+    "prediction": 104,
+    "completion": "67-54: 3,0 1,0 -> 13\n13*8: 4,2 0,1 -> 104\nFINAL: 104"
+  },
+  {
+    "id": "test_0139",
+    "prediction": 2820,
+    "completion": "38*6: 8,4 2,2 -> 228\n38*7: 6,5 6,2 -> 266\n228+2660: 8,0 8,0 8,0 2,0 -> 2888\n2888-68: 0,0 2,0 8,0 2,0 -> 2820\nFINAL: 2820"
+  },
+  {
+    "id": "test_0140",
+    "prediction": 144,
+    "completion": "96-72: 4,0 2,0 -> 24\n24*6: 4,2 4,1 -> 144\nFINAL: 144"
+  },
+  {
+    "id": "test_0141",
+    "prediction": 152,
+    "completion": "67+85: 2,1 5,1 -> 152\nFINAL: 152"
+  },
+  {
+    "id": "test_0142",
+    "prediction": 43,
+    "completion": "4*5: 0,2 -> 20\n23+20: 3,0 4,0 -> 43\nFINAL: 43"
+  },
+  {
+    "id": "test_0143",
+    "prediction": 623,
+    "completion": "89*7: 3,6 2,6 -> 623\nFINAL: 623"
+  },
+  {
+    "id": "test_0144",
+    "prediction": 76,
+    "completion": "74-36: 8,1 3,0 -> 38\n38*2: 6,1 7,0 -> 76\nFINAL: 76"
+  },
+  {
+    "id": "test_0145",
+    "prediction": 949,
+    "completion": "28*5: 0,4 4,1 -> 140\n28*3: 4,2 8,0 -> 84\n140+840: 0,0 8,0 9,0 -> 980\n980-31: 9,1 4,0 9,0 -> 949\nFINAL: 949"
+  },
+  {
+    "id": "test_0146",
+    "prediction": 228,
+    "completion": "76*3: 8,1 2,2 -> 228\nFINAL: 228"
+  },
+  {
+    "id": "test_0147",
+    "prediction": 116,
+    "completion": "32+84: 6,0 1,1 -> 116\nFINAL: 116"
+  },
+  {
+    "id": "test_0148",
+    "prediction": 69,
+    "completion": "6*9: 4,5 -> 54\n15+54: 9,0 6,0 -> 69\nFINAL: 69"
+  },
+  {
+    "id": "test_0149",
+    "prediction": 204,
+    "completion": "68*3: 4,2 0,2 -> 204\nFINAL: 204"
+  },
+  {
+    "id": "test_0150",
+    "prediction": 7553,
+    "completion": "79*6: 4,5 7,4 -> 474\n79*9: 1,8 1,7 -> 711\n474+7110: 4,0 8,0 5,0 7,0 -> 7584\n7584-31: 3,0 5,0 5,0 7,0 -> 7553\nFINAL: 7553"
+  },
+  {
+    "id": "test_0151",
+    "prediction": 280,
+    "completion": "40*7: 0,0 8,2 -> 280\nFINAL: 280"
+  },
+  {
+    "id": "test_0152",
+    "prediction": 178,
+    "completion": "89*2: 8,1 7,1 -> 178\nFINAL: 178"
+  },
+  {
+    "id": "test_0153",
+    "prediction": 390,
+    "completion": "78*5: 0,4 9,3 -> 390\nFINAL: 390"
+  },
+  {
+    "id": "test_0154",
+    "prediction": 5489,
+    "completion": "69*0: 0,0 0,0 -> 0\n69*8: 2,7 5,5 -> 552\n0+5520: 0,0 2,0 5,0 5,0 -> 5520\n5520-31: 9,1 8,1 4,0 5,0 -> 5489\nFINAL: 5489"
+  },
+  {
+    "id": "test_0155",
+    "prediction": 92,
+    "completion": "7*9: 3,6 -> 63\n29+63: 2,1 9,0 -> 92\nFINAL: 92"
+  },
+  {
+    "id": "test_0156",
+    "prediction": 159,
+    "completion": "53*3: 9,0 6,1 -> 159\nFINAL: 159"
+  },
+  {
+    "id": "test_0157",
+    "prediction": 26,
+    "completion": "54-41: 3,0 1,0 -> 13\n13*2: 6,0 2,0 -> 26\nFINAL: 26"
+  },
+  {
+    "id": "test_0158",
+    "prediction": 64,
+    "completion": "19+45: 4,1 6,0 -> 64\nFINAL: 64"
+  },
+  {
+    "id": "test_0159",
+    "prediction": 119,
+    "completion": "56+63: 9,0 1,1 -> 119\nFINAL: 119"
+  },
+  {
+    "id": "test_0160",
+    "prediction": 1044,
+    "completion": "13*3: 9,0 3,0 -> 39\n13*8: 4,2 0,1 -> 104\n39+1040: 9,0 7,0 0,0 1,0 -> 1079\n1079-35: 4,0 4,0 0,0 1,0 -> 1044\nFINAL: 1044"
+  },
+  {
+    "id": "test_0161",
+    "prediction": 112,
+    "completion": "54+58: 2,1 1,1 -> 112\nFINAL: 112"
+  },
+  {
+    "id": "test_0162",
+    "prediction": 8,
+    "completion": "52-50: 2,0 0,0 -> 2\n2*4: 8,0 -> 8\nFINAL: 8"
+  },
+  {
+    "id": "test_0163",
+    "prediction": 130,
+    "completion": "46+84: 0,1 3,1 -> 130\nFINAL: 130"
+  },
+  {
+    "id": "test_0164",
+    "prediction": 2275,
+    "completion": "26*9: 4,5 3,2 -> 234\n26*8: 8,4 0,2 -> 208\n234+2080: 4,0 1,1 3,0 2,0 -> 2314\n2314-39: 5,1 7,1 2,0 2,0 -> 2275\nFINAL: 2275"
+  },
+  {
+    "id": "test_0165",
+    "prediction": 78,
+    "completion": "19+59: 8,1 7,0 -> 78\nFINAL: 78"
+  },
+  {
+    "id": "test_0166",
+    "prediction": 60,
+    "completion": "3*4: 2,1 -> 12\n48+12: 0,1 6,0 -> 60\nFINAL: 60"
+  },
+  {
+    "id": "test_0167",
+    "prediction": 105,
+    "completion": "27-12: 5,0 1,0 -> 15\n15*7: 5,3 0,1 -> 105\nFINAL: 105"
+  },
+  {
+    "id": "test_0168",
+    "prediction": 159,
+    "completion": "9*9: 1,8 -> 81\n78+81: 9,0 5,1 -> 159\nFINAL: 159"
+  },
+  {
+    "id": "test_0169",
+    "prediction": 413,
+    "completion": "59*7: 3,6 1,4 -> 413\nFINAL: 413"
+  },
+  {
+    "id": "test_0170",
+    "prediction": 8250,
+    "completion": "85*8: 0,4 8,6 -> 680\n85*9: 5,4 6,7 -> 765\n680+7650: 0,0 3,1 3,1 8,0 -> 8330\n8330-80: 0,0 5,1 2,0 8,0 -> 8250\nFINAL: 8250"
+  },
+  {
+    "id": "test_0171",
+    "prediction": 408,
+    "completion": "80-12: 8,1 6,0 -> 68\n68*6: 8,4 2,4 -> 408\nFINAL: 408"
+  },
+  {
+    "id": "test_0172",
+    "prediction": 95,
+    "completion": "7*8: 6,5 -> 56\n39+56: 5,1 9,0 -> 95\nFINAL: 95"
+  },
+  {
+    "id": "test_0173",
+    "prediction": 7118,
+    "completion": "75*6: 0,3 5,4 -> 450\n75*9: 5,4 7,6 -> 675\n450+6750: 0,0 0,1 2,1 7,0 -> 7200\n7200-82: 8,1 1,1 1,0 7,0 -> 7118\nFINAL: 7118"
+  },
+  {
+    "id": "test_0174",
+    "prediction": 44,
+    "completion": "79-35: 4,0 4,0 -> 44\nFINAL: 44"
+  },
+  {
+    "id": "test_0175",
+    "prediction": 1049,
+    "completion": "30*6: 0,0 8,1 -> 180\n30*3: 0,0 9,0 -> 90\n180+900: 0,0 8,0 0,1 -> 1080\n1080-31: 9,1 4,0 0,0 1,0 -> 1049\nFINAL: 1049"
+  },
+  {
+    "id": "test_0176",
+    "prediction": 83,
+    "completion": "3*5: 5,1 -> 15\n68+15: 3,1 8,0 -> 83\nFINAL: 83"
+  },
+  {
+    "id": "test_0177",
+    "prediction": 49,
+    "completion": "83-76: 7,1 0,0 -> 7\n7*7: 9,4 -> 49\nFINAL: 49"
+  },
+  {
+    "id": "test_0178",
+    "prediction": 105,
+    "completion": "3*6: 8,1 -> 18\n87+18: 5,1 0,1 -> 105\nFINAL: 105"
+  },
+  {
+    "id": "test_0179",
+    "prediction": 364,
+    "completion": "91*4: 4,0 6,3 -> 364\nFINAL: 364"
+  },
+  {
+    "id": "test_0180",
+    "prediction": 4247,
+    "completion": "65*6: 0,3 9,3 -> 390\n65*6: 0,3 9,3 -> 390\n390+3900: 0,0 9,0 2,1 4,0 -> 4290\n4290-43: 7,1 4,0 2,0 4,0 -> 4247\nFINAL: 4247"
+  },
+  {
+    "id": "test_0181",
+    "prediction": 117,
+    "completion": "21+96: 7,0 1,1 -> 117\nFINAL: 117"
+  },
+  {
+    "id": "test_0182",
+    "prediction": 39,
+    "completion": "97-58: 9,1 3,0 -> 39\nFINAL: 39"
+  },
+  {
+    "id": "test_0183",
+    "prediction": 5460,
+    "completion": "66*3: 8,1 9,1 -> 198\n66*8: 8,4 2,5 -> 528\n198+5280: 8,0 7,1 4,0 5,0 -> 5478\n5478-18: 0,0 6,0 4,0 5,0 -> 5460\nFINAL: 5460"
+  },
+  {
+    "id": "test_0184",
+    "prediction": 36,
+    "completion": "49-13: 6,0 3,0 -> 36\nFINAL: 36"
+  },
+  {
+    "id": "test_0185",
+    "prediction": 53,
+    "completion": "92-39: 3,1 5,0 -> 53\nFINAL: 53"
+  },
+  {
+    "id": "test_0186",
+    "prediction": 60,
+    "completion": "20*3: 0,0 6,0 -> 60\nFINAL: 60"
+  },
+  {
+    "id": "test_0187",
+    "prediction": 7,
+    "completion": "27-26: 1,0 0,0 -> 1\n1*7: 7,0 -> 7\nFINAL: 7"
+  },
+  {
+    "id": "test_0188",
+    "prediction": 28,
+    "completion": "11+17: 8,0 2,0 -> 28\nFINAL: 28"
+  },
+  {
+    "id": "test_0189",
+    "prediction": 0,
+    "completion": "14-14: 0,0 0,0 -> 0\n0*3: 0,0 -> 0\nFINAL: 0"
+  },
+  {
+    "id": "test_0190",
+    "prediction": 30,
+    "completion": "74-44: 0,0 3,0 -> 30\nFINAL: 30"
+  },
+  {
+    "id": "test_0191",
+    "prediction": 101,
+    "completion": "7*7: 9,4 -> 49\n52+49: 1,1 0,1 -> 101\nFINAL: 101"
+  },
+  {
+    "id": "test_0192",
+    "prediction": 173,
+    "completion": "76+97: 3,1 7,1 -> 173\nFINAL: 173"
+  },
+  {
+    "id": "test_0193",
+    "prediction": 1560,
+    "completion": "17*7: 9,4 1,1 -> 119\n17*9: 3,6 5,1 -> 153\n119+1530: 9,0 4,0 6,0 1,0 -> 1649\n1649-79: 0,0 7,1 5,0 1,0 -> 1560\nFINAL: 1560"
+  },
+  {
+    "id": "test_0194",
+    "prediction": 16,
+    "completion": "84-68: 6,1 1,0 -> 16\nFINAL: 16"
+  },
+  {
+    "id": "test_0195",
+    "prediction": 6739,
+    "completion": "78*7: 6,5 1,5 -> 546\n78*8: 4,6 2,6 -> 624\n546+6240: 6,0 8,0 7,0 6,0 -> 6786\n6786-47: 9,1 3,0 7,0 6,0 -> 6739\nFINAL: 6739"
+  },
+  {
+    "id": "test_0196",
+    "prediction": 240,
+    "completion": "48*5: 0,4 4,2 -> 240\nFINAL: 240"
+  },
+  {
+    "id": "test_0197",
+    "prediction": 434,
+    "completion": "62*7: 4,1 3,4 -> 434\nFINAL: 434"
+  },
+  {
+    "id": "test_0198",
+    "prediction": 245,
+    "completion": "35*7: 5,3 4,2 -> 245\nFINAL: 245"
+  },
+  {
+    "id": "test_0199",
+    "prediction": 4337,
+    "completion": "65*7: 5,3 5,4 -> 455\n65*6: 0,3 9,3 -> 390\n455+3900: 5,0 5,0 3,1 4,0 -> 4355\n4355-18: 7,1 3,0 3,0 4,0 -> 4337\nFINAL: 4337"
+  },
+  {
+    "id": "test_0200",
+    "prediction": 98,
+    "completion": "2*4: 8,0 -> 8\n90+8: 8,0 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0201",
+    "prediction": 5186,
+    "completion": "65*0: 0,0 0,0 -> 0\n65*8: 0,4 2,5 -> 520\n0+5200: 0,0 0,0 2,0 5,0 -> 5200\n5200-14: 6,1 8,1 1,0 5,0 -> 5186\nFINAL: 5186"
+  },
+  {
+    "id": "test_0202",
+    "prediction": 125,
+    "completion": "62+63: 5,0 2,1 -> 125\nFINAL: 125"
+  },
+  {
+    "id": "test_0203",
+    "prediction": 12,
+    "completion": "69-57: 2,0 1,0 -> 12\nFINAL: 12"
+  },
+  {
+    "id": "test_0204",
+    "prediction": 124,
+    "completion": "38+86: 4,1 2,1 -> 124\nFINAL: 124"
+  },
+  {
+    "id": "test_0205",
+    "prediction": 24,
+    "completion": "47-41: 6,0 0,0 -> 6\n6*4: 4,2 -> 24\nFINAL: 24"
+  },
+  {
+    "id": "test_0206",
+    "prediction": 4573,
+    "completion": "59*9: 1,8 3,5 -> 531\n59*7: 3,6 1,4 -> 413\n531+4130: 1,0 6,0 6,0 4,0 -> 4661\n4661-88: 3,1 7,1 5,0 4,0 -> 4573\nFINAL: 4573"
+  },
+  {
+    "id": "test_0207",
+    "prediction": 87,
+    "completion": "34+53: 7,0 8,0 -> 87\nFINAL: 87"
+  },
+  {
+    "id": "test_0208",
+    "prediction": 30,
+    "completion": "15*2: 0,1 3,0 -> 30\nFINAL: 30"
+  },
+  {
+    "id": "test_0209",
+    "prediction": 65,
+    "completion": "80-15: 5,1 6,0 -> 65\nFINAL: 65"
+  },
+  {
+    "id": "test_0210",
+    "prediction": 128,
+    "completion": "32*4: 8,0 2,1 -> 128\nFINAL: 128"
+  },
+  {
+    "id": "test_0211",
+    "prediction": 28,
+    "completion": "81-53: 8,1 2,0 -> 28\nFINAL: 28"
+  },
+  {
+    "id": "test_0212",
+    "prediction": 76,
+    "completion": "85-47: 8,1 3,0 -> 38\n38*2: 6,1 7,0 -> 76\nFINAL: 76"
+  },
+  {
+    "id": "test_0213",
+    "prediction": 25,
+    "completion": "51-26: 5,1 2,0 -> 25\nFINAL: 25"
+  },
+  {
+    "id": "test_0214",
+    "prediction": 513,
+    "completion": "57*9: 3,6 1,5 -> 513\nFINAL: 513"
+  },
+  {
+    "id": "test_0215",
+    "prediction": 608,
+    "completion": "95-19: 6,1 7,0 -> 76\n76*8: 8,4 0,6 -> 608\nFINAL: 608"
+  },
+  {
+    "id": "test_0216",
+    "prediction": 536,
+    "completion": "67*8: 6,5 3,5 -> 536\nFINAL: 536"
+  },
+  {
+    "id": "test_0217",
+    "prediction": 99,
+    "completion": "81-48: 3,1 3,0 -> 33\n33*3: 9,0 9,0 -> 99\nFINAL: 99"
+  },
+  {
+    "id": "test_0218",
+    "prediction": 84,
+    "completion": "2*9: 8,1 -> 18\n66+18: 4,1 8,0 -> 84\nFINAL: 84"
+  },
+  {
+    "id": "test_0219",
+    "prediction": 175,
+    "completion": "86+89: 5,1 7,1 -> 175\nFINAL: 175"
+  },
+  {
+    "id": "test_0220",
+    "prediction": 11,
+    "completion": "68-57: 1,0 1,0 -> 11\nFINAL: 11"
+  },
+  {
+    "id": "test_0221",
+    "prediction": 29,
+    "completion": "97-68: 9,1 2,0 -> 29\nFINAL: 29"
+  },
+  {
+    "id": "test_0222",
+    "prediction": 184,
+    "completion": "92-69: 3,1 2,0 -> 23\n23*8: 4,2 5,1 -> 184\nFINAL: 184"
+  },
+  {
+    "id": "test_0223",
+    "prediction": 77,
+    "completion": "3*9: 7,2 -> 27\n50+27: 7,0 7,0 -> 77\nFINAL: 77"
+  },
+  {
+    "id": "test_0224",
+    "prediction": 48,
+    "completion": "40-16: 4,1 2,0 -> 24\n24*2: 8,0 4,0 -> 48\nFINAL: 48"
+  },
+  {
+    "id": "test_0225",
+    "prediction": 72,
+    "completion": "3*6: 8,1 -> 18\n54+18: 2,1 7,0 -> 72\nFINAL: 72"
+  },
+  {
+    "id": "test_0226",
+    "prediction": 136,
+    "completion": "7*9: 3,6 -> 63\n73+63: 6,0 3,1 -> 136\nFINAL: 136"
+  },
+  {
+    "id": "test_0227",
+    "prediction": 160,
+    "completion": "40*4: 0,0 6,1 -> 160\nFINAL: 160"
+  },
+  {
+    "id": "test_0228",
+    "prediction": 58,
+    "completion": "3*4: 2,1 -> 12\n46+12: 8,0 5,0 -> 58\nFINAL: 58"
+  },
+  {
+    "id": "test_0229",
+    "prediction": 1840,
+    "completion": "25*4: 0,2 0,1 -> 100\n25*7: 5,3 7,1 -> 175\n100+1750: 0,0 5,0 8,0 1,0 -> 1850\n1850-10: 0,0 4,0 8,0 1,0 -> 1840\nFINAL: 1840"
+  },
+  {
+    "id": "test_0230",
+    "prediction": 375,
+    "completion": "75*5: 5,2 7,3 -> 375\nFINAL: 375"
+  },
+  {
+    "id": "test_0231",
+    "prediction": 63,
+    "completion": "96-33: 3,0 6,0 -> 63\nFINAL: 63"
+  },
+  {
+    "id": "test_0232",
+    "prediction": 248,
+    "completion": "86-24: 2,0 6,0 -> 62\n62*4: 8,0 4,2 -> 248\nFINAL: 248"
+  },
+  {
+    "id": "test_0233",
+    "prediction": 1769,
+    "completion": "36*1: 6,0 3,0 -> 36\n36*5: 0,3 8,1 -> 180\n36+1800: 6,0 3,0 8,0 1,0 -> 1836\n1836-66: 0,0 7,1 7,0 1,0 -> 1769\nFINAL: 1769"
+  },
+  {
+    "id": "test_0234",
+    "prediction": 208,
+    "completion": "40-14: 6,1 2,0 -> 26\n26*8: 8,4 0,2 -> 208\nFINAL: 208"
+  },
+  {
+    "id": "test_0235",
+    "prediction": 121,
+    "completion": "30+91: 1,0 2,1 -> 121\nFINAL: 121"
+  },
+  {
+    "id": "test_0236",
+    "prediction": 5105,
+    "completion": "60*6: 0,0 6,3 -> 360\n60*8: 0,0 8,4 -> 480\n360+4800: 0,0 6,0 1,1 5,0 -> 5160\n5160-55: 5,1 0,0 1,0 5,0 -> 5105\nFINAL: 5105"
+  },
+  {
+    "id": "test_0237",
+    "prediction": 20,
+    "completion": "47-27: 0,0 2,0 -> 20\nFINAL: 20"
+  },
+  {
+    "id": "test_0238",
+    "prediction": 805,
+    "completion": "19*3: 7,2 5,0 -> 57\n19*4: 6,3 7,0 -> 76\n57+760: 7,0 1,1 8,0 -> 817\n817-12: 5,0 0,0 8,0 -> 805\nFINAL: 805"
+  },
+  {
+    "id": "test_0239",
+    "prediction": 1805,
+    "completion": "39*7: 3,6 7,2 -> 273\n39*4: 6,3 5,1 -> 156\n273+1560: 3,0 3,1 8,0 1,0 -> 1833\n1833-28: 5,1 0,0 8,0 1,0 -> 1805\nFINAL: 1805"
+  },
+  {
+    "id": "test_0240",
+    "prediction": 105,
+    "completion": "15*7: 5,3 0,1 -> 105\nFINAL: 105"
+  },
+  {
+    "id": "test_0241",
+    "prediction": 48,
+    "completion": "31-25: 6,1 0,0 -> 6\n6*8: 8,4 -> 48\nFINAL: 48"
+  },
+  {
+    "id": "test_0242",
+    "prediction": 87,
+    "completion": "22+65: 7,0 8,0 -> 87\nFINAL: 87"
+  },
+  {
+    "id": "test_0243",
+    "prediction": 40,
+    "completion": "25-15: 0,0 1,0 -> 10\n10*4: 0,0 4,0 -> 40\nFINAL: 40"
+  },
+  {
+    "id": "test_0244",
+    "prediction": 207,
+    "completion": "91-68: 3,1 2,0 -> 23\n23*9: 7,2 0,2 -> 207\nFINAL: 207"
+  },
+  {
+    "id": "test_0245",
+    "prediction": 83,
+    "completion": "34+49: 3,1 8,0 -> 83\nFINAL: 83"
+  },
+  {
+    "id": "test_0246",
+    "prediction": 75,
+    "completion": "23+52: 5,0 7,0 -> 75\nFINAL: 75"
+  },
+  {
+    "id": "test_0247",
+    "prediction": 13,
+    "completion": "75-62: 3,0 1,0 -> 13\nFINAL: 13"
+  },
+  {
+    "id": "test_0248",
+    "prediction": 1765,
+    "completion": "20*2: 0,0 4,0 -> 40\n20*9: 0,0 8,1 -> 180\n40+1800: 0,0 4,0 8,0 1,0 -> 1840\n1840-75: 5,1 6,1 7,0 1,0 -> 1765\nFINAL: 1765"
+  },
+  {
+    "id": "test_0249",
+    "prediction": 73,
+    "completion": "3*5: 5,1 -> 15\n58+15: 3,1 7,0 -> 73\nFINAL: 73"
+  },
+  {
+    "id": "test_0250",
+    "prediction": 143,
+    "completion": "7*8: 6,5 -> 56\n87+56: 3,1 4,1 -> 143\nFINAL: 143"
+  },
+  {
+    "id": "test_0251",
+    "prediction": 24,
+    "completion": "45-21: 4,0 2,0 -> 24\nFINAL: 24"
+  },
+  {
+    "id": "test_0252",
+    "prediction": 161,
+    "completion": "23*7: 1,2 6,1 -> 161\nFINAL: 161"
+  },
+  {
+    "id": "test_0253",
+    "prediction": 826,
+    "completion": "94*9: 6,3 2,8 -> 826\nFINAL: 826"
+  },
+  {
+    "id": "test_0254",
+    "prediction": 117,
+    "completion": "5*6: 0,3 -> 30\n87+30: 7,0 1,1 -> 117\nFINAL: 117"
+  },
+  {
+    "id": "test_0255",
+    "prediction": 150,
+    "completion": "91-61: 0,0 3,0 -> 30\n30*5: 0,0 5,1 -> 150\nFINAL: 150"
+  },
+  {
+    "id": "test_0256",
+    "prediction": 118,
+    "completion": "31+87: 8,0 1,1 -> 118\nFINAL: 118"
+  },
+  {
+    "id": "test_0257",
+    "prediction": 28,
+    "completion": "87-59: 8,1 2,0 -> 28\nFINAL: 28"
+  },
+  {
+    "id": "test_0258",
+    "prediction": 28,
+    "completion": "2*9: 8,1 -> 18\n10+18: 8,0 2,0 -> 28\nFINAL: 28"
+  },
+  {
+    "id": "test_0259",
+    "prediction": 98,
+    "completion": "6*9: 4,5 -> 54\n44+54: 8,0 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0260",
+    "prediction": 88,
+    "completion": "41+47: 8,0 8,0 -> 88\nFINAL: 88"
+  },
+  {
+    "id": "test_0261",
+    "prediction": 414,
+    "completion": "69*6: 4,5 1,4 -> 414\nFINAL: 414"
+  },
+  {
+    "id": "test_0262",
+    "prediction": 30,
+    "completion": "45-15: 0,0 3,0 -> 30\nFINAL: 30"
+  },
+  {
+    "id": "test_0263",
+    "prediction": 6,
+    "completion": "84-78: 6,1 0,0 -> 6\nFINAL: 6"
+  },
+  {
+    "id": "test_0264",
+    "prediction": 69,
+    "completion": "97-28: 9,1 6,0 -> 69\nFINAL: 69"
+  },
+  {
+    "id": "test_0265",
+    "prediction": 149,
+    "completion": "6*9: 4,5 -> 54\n95+54: 9,0 4,1 -> 149\nFINAL: 149"
+  },
+  {
+    "id": "test_0266",
+    "prediction": 232,
+    "completion": "58*4: 2,3 3,2 -> 232\nFINAL: 232"
+  },
+  {
+    "id": "test_0267",
+    "prediction": 8,
+    "completion": "66-58: 8,1 0,0 -> 8\nFINAL: 8"
+  },
+  {
+    "id": "test_0268",
+    "prediction": 64,
+    "completion": "3*7: 1,2 -> 21\n43+21: 4,0 6,0 -> 64\nFINAL: 64"
+  },
+  {
+    "id": "test_0269",
+    "prediction": 135,
+    "completion": "15*9: 5,4 3,1 -> 135\nFINAL: 135"
+  },
+  {
+    "id": "test_0270",
+    "prediction": 45,
+    "completion": "16+29: 5,1 4,0 -> 45\nFINAL: 45"
+  },
+  {
+    "id": "test_0271",
+    "prediction": 78,
+    "completion": "3*9: 7,2 -> 27\n51+27: 8,0 7,0 -> 78\nFINAL: 78"
+  },
+  {
+    "id": "test_0272",
+    "prediction": 2,
+    "completion": "69-67: 2,0 0,0 -> 2\nFINAL: 2"
+  },
+  {
+    "id": "test_0273",
+    "prediction": 71,
+    "completion": "83-12: 1,0 7,0 -> 71\nFINAL: 71"
+  },
+  {
+    "id": "test_0274",
+    "prediction": 63,
+    "completion": "77-14: 3,0 6,0 -> 63\nFINAL: 63"
+  },
+  {
+    "id": "test_0275",
+    "prediction": 26,
+    "completion": "36-23: 3,0 1,0 -> 13\n13*2: 6,0 2,0 -> 26\nFINAL: 26"
+  },
+  {
+    "id": "test_0276",
+    "prediction": 2155,
+    "completion": "27*3: 1,2 8,0 -> 81\n27*8: 6,5 1,2 -> 216\n81+2160: 1,0 4,1 2,0 2,0 -> 2241\n2241-86: 5,1 5,1 1,0 2,0 -> 2155\nFINAL: 2155"
+  },
+  {
+    "id": "test_0277",
+    "prediction": 840,
+    "completion": "22*2: 4,0 4,0 -> 44\n22*4: 8,0 8,0 -> 88\n44+880: 4,0 2,1 9,0 -> 924\n924-84: 0,0 4,1 8,0 -> 840\nFINAL: 840"
+  },
+  {
+    "id": "test_0278",
+    "prediction": 175,
+    "completion": "87+88: 5,1 7,1 -> 175\nFINAL: 175"
+  },
+  {
+    "id": "test_0279",
+    "prediction": 90,
+    "completion": "60-42: 8,1 1,0 -> 18\n18*5: 0,4 9,0 -> 90\nFINAL: 90"
+  },
+  {
+    "id": "test_0280",
+    "prediction": 29,
+    "completion": "70-41: 9,1 2,0 -> 29\nFINAL: 29"
+  },
+  {
+    "id": "test_0281",
+    "prediction": 141,
+    "completion": "46+95: 1,1 4,1 -> 141\nFINAL: 141"
+  },
+  {
+    "id": "test_0282",
+    "prediction": 33,
+    "completion": "11*3: 3,0 3,0 -> 33\nFINAL: 33"
+  },
+  {
+    "id": "test_0283",
+    "prediction": 432,
+    "completion": "84-36: 8,1 4,0 -> 48\n48*9: 2,7 3,4 -> 432\nFINAL: 432"
+  },
+  {
+    "id": "test_0284",
+    "prediction": 45,
+    "completion": "70-65: 5,1 0,0 -> 5\n5*9: 5,4 -> 45\nFINAL: 45"
+  },
+  {
+    "id": "test_0285",
+    "prediction": 54,
+    "completion": "3*8: 4,2 -> 24\n30+24: 4,0 5,0 -> 54\nFINAL: 54"
+  },
+  {
+    "id": "test_0286",
+    "prediction": 136,
+    "completion": "34*4: 6,1 3,1 -> 136\nFINAL: 136"
+  },
+  {
+    "id": "test_0287",
+    "prediction": 104,
+    "completion": "38+66: 4,1 0,1 -> 104\nFINAL: 104"
+  },
+  {
+    "id": "test_0288",
+    "prediction": 50,
+    "completion": "85-35: 0,0 5,0 -> 50\nFINAL: 50"
+  },
+  {
+    "id": "test_0289",
+    "prediction": 22,
+    "completion": "2*6: 2,1 -> 12\n10+12: 2,0 2,0 -> 22\nFINAL: 22"
+  },
+  {
+    "id": "test_0290",
+    "prediction": 154,
+    "completion": "69+85: 4,1 5,1 -> 154\nFINAL: 154"
+  },
+  {
+    "id": "test_0291",
+    "prediction": 83,
+    "completion": "2*7: 4,1 -> 14\n69+14: 3,1 8,0 -> 83\nFINAL: 83"
+  },
+  {
+    "id": "test_0292",
+    "prediction": 7,
+    "completion": "92-85: 7,1 0,0 -> 7\nFINAL: 7"
+  },
+  {
+    "id": "test_0293",
+    "prediction": 7,
+    "completion": "79-72: 7,0 0,0 -> 7\nFINAL: 7"
+  },
+  {
+    "id": "test_0294",
+    "prediction": 312,
+    "completion": "78*4: 2,3 1,3 -> 312\nFINAL: 312"
+  },
+  {
+    "id": "test_0295",
+    "prediction": 64,
+    "completion": "99-35: 4,0 6,0 -> 64\nFINAL: 64"
+  },
+  {
+    "id": "test_0296",
+    "prediction": 103,
+    "completion": "38+65: 3,1 0,1 -> 103\nFINAL: 103"
+  },
+  {
+    "id": "test_0297",
+    "prediction": 33,
+    "completion": "2*9: 8,1 -> 18\n15+18: 3,1 3,0 -> 33\nFINAL: 33"
+  },
+  {
+    "id": "test_0298",
+    "prediction": 118,
+    "completion": "24+94: 8,0 1,1 -> 118\nFINAL: 118"
+  },
+  {
+    "id": "test_0299",
+    "prediction": 49,
+    "completion": "62-13: 9,1 4,0 -> 49\nFINAL: 49"
+  },
+  {
+    "id": "test_0300",
+    "prediction": 54,
+    "completion": "69-15: 4,0 5,0 -> 54\nFINAL: 54"
+  },
+  {
+    "id": "test_0301",
+    "prediction": 681,
+    "completion": "15*0: 0,0 0,0 -> 0\n15*5: 5,2 7,0 -> 75\n0+750: 0,0 5,0 7,0 -> 750\n750-69: 1,1 8,1 6,0 -> 681\nFINAL: 681"
+  },
+  {
+    "id": "test_0302",
+    "prediction": 7687,
+    "completion": "84*2: 8,0 6,1 -> 168\n84*9: 6,3 5,7 -> 756\n168+7560: 8,0 2,1 7,0 7,0 -> 7728\n7728-41: 7,0 8,1 6,0 7,0 -> 7687\nFINAL: 7687"
+  },
+  {
+    "id": "test_0303",
+    "prediction": 195,
+    "completion": "65*3: 5,1 9,1 -> 195\nFINAL: 195"
+  },
+  {
+    "id": "test_0304",
+    "prediction": 42,
+    "completion": "93-87: 6,1 0,0 -> 6\n6*7: 2,4 -> 42\nFINAL: 42"
+  },
+  {
+    "id": "test_0305",
+    "prediction": 93,
+    "completion": "3*8: 4,2 -> 24\n69+24: 3,1 9,0 -> 93\nFINAL: 93"
+  },
+  {
+    "id": "test_0306",
+    "prediction": 78,
+    "completion": "92-14: 8,1 7,0 -> 78\nFINAL: 78"
+  },
+  {
+    "id": "test_0307",
+    "prediction": 588,
+    "completion": "98*6: 8,4 8,5 -> 588\nFINAL: 588"
+  },
+  {
+    "id": "test_0308",
+    "prediction": 80,
+    "completion": "63-43: 0,0 2,0 -> 20\n20*4: 0,0 8,0 -> 80\nFINAL: 80"
+  },
+  {
+    "id": "test_0309",
+    "prediction": 3612,
+    "completion": "37*9: 3,6 3,3 -> 333\n37*9: 3,6 3,3 -> 333\n333+3330: 3,0 6,0 6,0 3,0 -> 3663\n3663-51: 2,0 1,0 6,0 3,0 -> 3612\nFINAL: 3612"
+  },
+  {
+    "id": "test_0310",
+    "prediction": 51,
+    "completion": "5*7: 5,3 -> 35\n16+35: 1,1 5,0 -> 51\nFINAL: 51"
+  },
+  {
+    "id": "test_0311",
+    "prediction": 546,
+    "completion": "78*7: 6,5 1,5 -> 546\nFINAL: 546"
+  },
+  {
+    "id": "test_0312",
+    "prediction": 70,
+    "completion": "47-12: 5,0 3,0 -> 35\n35*2: 0,1 7,0 -> 70\nFINAL: 70"
+  },
+  {
+    "id": "test_0313",
+    "prediction": 2784,
+    "completion": "36*9: 4,5 2,3 -> 324\n36*7: 2,4 2,2 -> 252\n324+2520: 4,0 4,0 8,0 2,0 -> 2844\n2844-60: 4,0 8,1 7,0 2,0 -> 2784\nFINAL: 2784"
+  },
+  {
+    "id": "test_0314",
+    "prediction": 541,
+    "completion": "19*3: 7,2 5,0 -> 57\n19*3: 7,2 5,0 -> 57\n57+570: 7,0 2,1 6,0 -> 627\n627-86: 1,0 4,1 5,0 -> 541\nFINAL: 541"
+  },
+  {
+    "id": "test_0315",
+    "prediction": 116,
+    "completion": "3*8: 4,2 -> 24\n92+24: 6,0 1,1 -> 116\nFINAL: 116"
+  },
+  {
+    "id": "test_0316",
+    "prediction": 21,
+    "completion": "52-31: 1,0 2,0 -> 21\nFINAL: 21"
+  },
+  {
+    "id": "test_0317",
+    "prediction": 88,
+    "completion": "39+49: 8,1 8,0 -> 88\nFINAL: 88"
+  },
+  {
+    "id": "test_0318",
+    "prediction": 582,
+    "completion": "97*6: 2,4 8,5 -> 582\nFINAL: 582"
+  },
+  {
+    "id": "test_0319",
+    "prediction": 70,
+    "completion": "10*7: 0,0 7,0 -> 70\nFINAL: 70"
+  },
+  {
+    "id": "test_0320",
+    "prediction": 57,
+    "completion": "47-28: 9,1 1,0 -> 19\n19*3: 7,2 5,0 -> 57\nFINAL: 57"
+  },
+  {
+    "id": "test_0321",
+    "prediction": 240,
+    "completion": "57-27: 0,0 3,0 -> 30\n30*8: 0,0 4,2 -> 240\nFINAL: 240"
+  },
+  {
+    "id": "test_0322",
+    "prediction": 87,
+    "completion": "4*9: 6,3 -> 36\n51+36: 7,0 8,0 -> 87\nFINAL: 87"
+  },
+  {
+    "id": "test_0323",
+    "prediction": 67,
+    "completion": "2*5: 0,1 -> 10\n57+10: 7,0 6,0 -> 67\nFINAL: 67"
+  },
+  {
+    "id": "test_0324",
+    "prediction": 152,
+    "completion": "69+83: 2,1 5,1 -> 152\nFINAL: 152"
+  },
+  {
+    "id": "test_0325",
+    "prediction": 42,
+    "completion": "14*3: 2,1 4,0 -> 42\nFINAL: 42"
+  },
+  {
+    "id": "test_0326",
+    "prediction": 140,
+    "completion": "49+91: 0,1 4,1 -> 140\nFINAL: 140"
+  },
+  {
+    "id": "test_0327",
+    "prediction": 86,
+    "completion": "4*5: 0,2 -> 20\n66+20: 6,0 8,0 -> 86\nFINAL: 86"
+  },
+  {
+    "id": "test_0328",
+    "prediction": 94,
+    "completion": "46+48: 4,1 9,0 -> 94\nFINAL: 94"
+  },
+  {
+    "id": "test_0329",
+    "prediction": 10,
+    "completion": "87-77: 0,0 1,0 -> 10\nFINAL: 10"
+  },
+  {
+    "id": "test_0330",
+    "prediction": 2883,
+    "completion": "39*5: 5,4 9,1 -> 195\n39*7: 3,6 7,2 -> 273\n195+2730: 5,0 2,1 9,0 2,0 -> 2925\n2925-42: 3,0 8,1 8,0 2,0 -> 2883\nFINAL: 2883"
+  },
+  {
+    "id": "test_0331",
+    "prediction": 249,
+    "completion": "83*3: 9,0 4,2 -> 249\nFINAL: 249"
+  },
+  {
+    "id": "test_0332",
+    "prediction": 86,
+    "completion": "3*3: 9,0 -> 9\n77+9: 6,1 8,0 -> 86\nFINAL: 86"
+  },
+  {
+    "id": "test_0333",
+    "prediction": 112,
+    "completion": "8*9: 2,7 -> 72\n40+72: 2,0 1,1 -> 112\nFINAL: 112"
+  },
+  {
+    "id": "test_0334",
+    "prediction": 264,
+    "completion": "66*4: 4,2 6,2 -> 264\nFINAL: 264"
+  },
+  {
+    "id": "test_0335",
+    "prediction": 69,
+    "completion": "5*9: 5,4 -> 45\n24+45: 9,0 6,0 -> 69\nFINAL: 69"
+  },
+  {
+    "id": "test_0336",
+    "prediction": 219,
+    "completion": "73*3: 9,0 1,2 -> 219\nFINAL: 219"
+  },
+  {
+    "id": "test_0337",
+    "prediction": 60,
+    "completion": "30*2: 0,0 6,0 -> 60\nFINAL: 60"
+  },
+  {
+    "id": "test_0338",
+    "prediction": 216,
+    "completion": "24*9: 6,3 1,2 -> 216\nFINAL: 216"
+  },
+  {
+    "id": "test_0339",
+    "prediction": 485,
+    "completion": "11*2: 2,0 2,0 -> 22\n11*5: 5,0 5,0 -> 55\n22+550: 2,0 7,0 5,0 -> 572\n572-87: 5,1 8,1 4,0 -> 485\nFINAL: 485"
+  },
+  {
+    "id": "test_0340",
+    "prediction": 1733,
+    "completion": "18*8: 4,6 4,1 -> 144\n18*9: 2,7 6,1 -> 162\n144+1620: 4,0 6,0 7,0 1,0 -> 1764\n1764-31: 3,0 3,0 7,0 1,0 -> 1733\nFINAL: 1733"
+  },
+  {
+    "id": "test_0341",
+    "prediction": 49,
+    "completion": "63-14: 9,1 4,0 -> 49\nFINAL: 49"
+  },
+  {
+    "id": "test_0342",
+    "prediction": 87,
+    "completion": "3*9: 7,2 -> 27\n60+27: 7,0 8,0 -> 87\nFINAL: 87"
+  },
+  {
+    "id": "test_0343",
+    "prediction": 42,
+    "completion": "59-17: 2,0 4,0 -> 42\nFINAL: 42"
+  },
+  {
+    "id": "test_0344",
+    "prediction": 462,
+    "completion": "84-18: 6,1 6,0 -> 66\n66*7: 2,4 6,4 -> 462\nFINAL: 462"
+  },
+  {
+    "id": "test_0345",
+    "prediction": 38,
+    "completion": "3*9: 7,2 -> 27\n11+27: 8,0 3,0 -> 38\nFINAL: 38"
+  },
+  {
+    "id": "test_0346",
+    "prediction": 8342,
+    "completion": "85*9: 5,4 6,7 -> 765\n85*9: 5,4 6,7 -> 765\n765+7650: 5,0 1,1 4,1 8,0 -> 8415\n8415-73: 2,0 4,1 3,0 8,0 -> 8342\nFINAL: 8342"
+  },
+  {
+    "id": "test_0347",
+    "prediction": 56,
+    "completion": "66-58: 8,1 0,0 -> 8\n8*7: 6,5 -> 56\nFINAL: 56"
+  },
+  {
+    "id": "test_0348",
+    "prediction": 330,
+    "completion": "66*5: 0,3 3,3 -> 330\nFINAL: 330"
+  },
+  {
+    "id": "test_0349",
+    "prediction": 69,
+    "completion": "92-23: 9,1 6,0 -> 69\nFINAL: 69"
+  },
+  {
+    "id": "test_0350",
+    "prediction": 224,
+    "completion": "32*7: 4,1 2,2 -> 224\nFINAL: 224"
+  },
+  {
+    "id": "test_0351",
+    "prediction": 738,
+    "completion": "82*9: 8,1 4,7 -> 738\nFINAL: 738"
+  },
+  {
+    "id": "test_0352",
+    "prediction": 100,
+    "completion": "15+85: 0,1 0,1 -> 100\nFINAL: 100"
+  },
+  {
+    "id": "test_0353",
+    "prediction": 4,
+    "completion": "60-58: 2,1 0,0 -> 2\n2*2: 4,0 -> 4\nFINAL: 4"
+  },
+  {
+    "id": "test_0354",
+    "prediction": 22,
+    "completion": "95-73: 2,0 2,0 -> 22\nFINAL: 22"
+  },
+  {
+    "id": "test_0355",
+    "prediction": 100,
+    "completion": "66-46: 0,0 2,0 -> 20\n20*5: 0,0 0,1 -> 100\nFINAL: 100"
+  },
+  {
+    "id": "test_0356",
+    "prediction": 3,
+    "completion": "21-18: 3,1 0,0 -> 3\nFINAL: 3"
+  },
+  {
+    "id": "test_0357",
+    "prediction": 1381,
+    "completion": "34*1: 4,0 3,0 -> 34\n34*4: 6,1 3,1 -> 136\n34+1360: 4,0 9,0 3,0 1,0 -> 1394\n1394-13: 1,0 8,0 3,0 1,0 -> 1381\nFINAL: 1381"
+  },
+  {
+    "id": "test_0358",
+    "prediction": 480,
+    "completion": "96*5: 0,3 8,4 -> 480\nFINAL: 480"
+  },
+  {
+    "id": "test_0359",
+    "prediction": 76,
+    "completion": "19*4: 6,3 7,0 -> 76\nFINAL: 76"
+  },
+  {
+    "id": "test_0360",
+    "prediction": 41,
+    "completion": "70-29: 1,1 4,0 -> 41\nFINAL: 41"
+  },
+  {
+    "id": "test_0361",
+    "prediction": 63,
+    "completion": "87-66: 1,0 2,0 -> 21\n21*3: 3,0 6,0 -> 63\nFINAL: 63"
+  },
+  {
+    "id": "test_0362",
+    "prediction": 283,
+    "completion": "11*8: 8,0 8,0 -> 88\n11*1: 1,0 1,0 -> 11\n88+110: 8,0 9,0 9,0 -> 298\n298-15: 3,0 8,0 9,0 -> 283\nFINAL: 283"
+  },
+  {
+    "id": "test_0363",
+    "prediction": 59,
+    "completion": "23+36: 9,0 5,0 -> 59\nFINAL: 59"
+  },
+  {
+    "id": "test_0364",
+    "prediction": 13,
+    "completion": "34-21: 3,0 1,0 -> 13\nFINAL: 13"
+  },
+  {
+    "id": "test_0365",
+    "prediction": 142,
+    "completion": "44+98: 2,1 4,1 -> 142\nFINAL: 142"
+  },
+  {
+    "id": "test_0366",
+    "prediction": 80,
+    "completion": "31+49: 0,1 8,0 -> 80\nFINAL: 80"
+  },
+  {
+    "id": "test_0367",
+    "prediction": 103,
+    "completion": "44+59: 3,1 0,1 -> 103\nFINAL: 103"
+  },
+  {
+    "id": "test_0368",
+    "prediction": 252,
+    "completion": "86-44: 2,0 4,0 -> 42\n42*6: 2,1 5,2 -> 252\nFINAL: 252"
+  },
+  {
+    "id": "test_0369",
+    "prediction": 107,
+    "completion": "14+93: 7,0 0,1 -> 107\nFINAL: 107"
+  },
+  {
+    "id": "test_0370",
+    "prediction": 53,
+    "completion": "2*6: 2,1 -> 12\n41+12: 3,0 5,0 -> 53\nFINAL: 53"
+  },
+  {
+    "id": "test_0371",
+    "prediction": 208,
+    "completion": "52*4: 8,0 0,2 -> 208\nFINAL: 208"
+  },
+  {
+    "id": "test_0372",
+    "prediction": 92,
+    "completion": "37+55: 2,1 9,0 -> 92\nFINAL: 92"
+  },
+  {
+    "id": "test_0373",
+    "prediction": 624,
+    "completion": "96-18: 8,1 7,0 -> 78\n78*8: 4,6 2,6 -> 624\nFINAL: 624"
+  },
+  {
+    "id": "test_0374",
+    "prediction": 106,
+    "completion": "51+55: 6,0 0,1 -> 106\nFINAL: 106"
+  },
+  {
+    "id": "test_0375",
+    "prediction": 368,
+    "completion": "92*4: 8,0 6,3 -> 368\nFINAL: 368"
+  },
+  {
+    "id": "test_0376",
+    "prediction": 108,
+    "completion": "2*5: 0,1 -> 10\n98+10: 8,0 0,1 -> 108\nFINAL: 108"
+  },
+  {
+    "id": "test_0377",
+    "prediction": 79,
+    "completion": "34+45: 9,0 7,0 -> 79\nFINAL: 79"
+  },
+  {
+    "id": "test_0378",
+    "prediction": 28,
+    "completion": "80-52: 8,1 2,0 -> 28\nFINAL: 28"
+  },
+  {
+    "id": "test_0379",
+    "prediction": 17,
+    "completion": "86-69: 7,1 1,0 -> 17\nFINAL: 17"
+  },
+  {
+    "id": "test_0380",
+    "prediction": 84,
+    "completion": "14*6: 4,2 8,0 -> 84\nFINAL: 84"
+  },
+  {
+    "id": "test_0381",
+    "prediction": 27,
+    "completion": "26-23: 3,0 0,0 -> 3\n3*9: 7,2 -> 27\nFINAL: 27"
+  },
+  {
+    "id": "test_0382",
+    "prediction": 2,
+    "completion": "76-74: 2,0 0,0 -> 2\nFINAL: 2"
+  },
+  {
+    "id": "test_0383",
+    "prediction": 128,
+    "completion": "16*8: 8,4 2,1 -> 128\nFINAL: 128"
+  },
+  {
+    "id": "test_0384",
+    "prediction": 682,
+    "completion": "78*9: 2,7 0,7 -> 682\nFINAL: 682"
+  },
+  {
+    "id": "test_0385",
+    "prediction": 45,
+    "completion": "3*6: 8,1 -> 18\n27+18: 5,1 4,0 -> 45\nFINAL: 45"
+  },
+  {
+    "id": "test_0386",
+    "prediction": 5645,
+    "completion": "65*7: 5,3 5,4 -> 455\n65*8: 0,4 2,5 -> 520\n455+5200: 5,0 5,0 6,0 5,0 -> 5655\n5655-10: 5,0 4,0 6,0 5,0 -> 5645\nFINAL: 5645"
+  },
+  {
+    "id": "test_0387",
+    "prediction": 1728,
+    "completion": "31*8: 8,0 4,2 -> 248\n31*5: 5,0 5,1 -> 155\n248+1550: 8,0 9,0 7,0 1,0 -> 1798\n1798-70: 8,0 2,0 7,0 1,0 -> 1728\nFINAL: 1728"
+  },
+  {
+    "id": "test_0388",
+    "prediction": 273,
+    "completion": "91*3: 3,0 7,2 -> 273\nFINAL: 273"
+  },
+  {
+    "id": "test_0389",
+    "prediction": 245,
+    "completion": "93-44: 9,1 4,0 -> 49\n49*5: 5,4 4,2 -> 245\nFINAL: 245"
+  },
+  {
+    "id": "test_0390",
+    "prediction": 81,
+    "completion": "6*9: 4,5 -> 54\n27+54: 1,1 8,0 -> 81\nFINAL: 81"
+  },
+  {
+    "id": "test_0391",
+    "prediction": 3742,
+    "completion": "44*6: 4,2 6,2 -> 264\n44*8: 2,3 5,3 -> 352\n264+3520: 4,0 8,0 7,0 3,0 -> 3784\n3784-42: 2,0 4,0 7,0 3,0 -> 3742\nFINAL: 3742"
+  },
+  {
+    "id": "test_0392",
+    "prediction": 1055,
+    "completion": "13*4: 2,1 5,0 -> 52\n13*8: 4,2 0,1 -> 104\n52+1040: 2,0 9,0 0,0 1,0 -> 1092\n1092-37: 5,1 5,0 0,0 1,0 -> 1055\nFINAL: 1055"
+  },
+  {
+    "id": "test_0393",
+    "prediction": 651,
+    "completion": "93*7: 1,2 5,6 -> 651\nFINAL: 651"
+  },
+  {
+    "id": "test_0394",
+    "prediction": 64,
+    "completion": "29+35: 4,1 6,0 -> 64\nFINAL: 64"
+  },
+  {
+    "id": "test_0395",
+    "prediction": 72,
+    "completion": "81-45: 6,1 3,0 -> 36\n36*2: 2,1 7,0 -> 72\nFINAL: 72"
+  },
+  {
+    "id": "test_0396",
+    "prediction": 1822,
+    "completion": "33*7: 1,2 3,2 -> 231\n33*5: 5,1 6,1 -> 165\n231+1650: 1,0 8,0 8,0 1,0 -> 1881\n1881-59: 2,1 2,0 8,0 1,0 -> 1822\nFINAL: 1822"
+  },
+  {
+    "id": "test_0397",
+    "prediction": 64,
+    "completion": "91-75: 6,1 1,0 -> 16\n16*4: 4,2 6,0 -> 64\nFINAL: 64"
+  },
+  {
+    "id": "test_0398",
+    "prediction": 7813,
+    "completion": "87*0: 0,0 0,0 -> 0\n87*9: 3,6 8,7 -> 783\n0+7830: 0,0 3,0 8,0 7,0 -> 7830\n7830-17: 3,1 1,0 8,0 7,0 -> 7813\nFINAL: 7813"
+  },
+  {
+    "id": "test_0399",
+    "prediction": 408,
+    "completion": "95-44: 1,0 5,0 -> 51\n51*8: 8,0 0,4 -> 408\nFINAL: 408"
+  },
+  {
+    "id": "test_0400",
+    "prediction": 53,
+    "completion": "4*5: 0,2 -> 20\n33+20: 3,0 5,0 -> 53\nFINAL: 53"
+  },
+  {
+    "id": "test_0401",
+    "prediction": 4209,
+    "completion": "49*6: 4,5 9,2 -> 294\n49*8: 2,7 9,3 -> 392\n294+3920: 4,0 1,1 2,1 4,0 -> 4214\n4214-15: 9,1 0,0 2,0 4,0 -> 4209\nFINAL: 4209"
+  },
+  {
+    "id": "test_0402",
+    "prediction": 51,
+    "completion": "3*9: 7,2 -> 27\n24+27: 1,1 5,0 -> 51\nFINAL: 51"
+  },
+  {
+    "id": "test_0403",
+    "prediction": 50,
+    "completion": "67-17: 0,0 5,0 -> 50\nFINAL: 50"
+  },
+  {
+    "id": "test_0404",
+    "prediction": 305,
+    "completion": "92-31: 1,0 6,0 -> 61\n61*5: 5,0 0,3 -> 305\nFINAL: 305"
+  },
+  {
+    "id": "test_0405",
+    "prediction": 93,
+    "completion": "36+57: 3,1 9,0 -> 93\nFINAL: 93"
+  },
+  {
+    "id": "test_0406",
+    "prediction": 475,
+    "completion": "95*5: 5,2 7,4 -> 475\nFINAL: 475"
+  },
+  {
+    "id": "test_0407",
+    "prediction": 108,
+    "completion": "88-70: 8,0 1,0 -> 18\n18*6: 8,4 0,1 -> 108\nFINAL: 108"
+  },
+  {
+    "id": "test_0408",
+    "prediction": 139,
+    "completion": "47+92: 9,0 3,1 -> 139\nFINAL: 139"
+  },
+  {
+    "id": "test_0409",
+    "prediction": 198,
+    "completion": "33*6: 8,1 9,1 -> 198\nFINAL: 198"
+  },
+  {
+    "id": "test_0410",
+    "prediction": 63,
+    "completion": "18+45: 3,1 6,0 -> 63\nFINAL: 63"
+  },
+  {
+    "id": "test_0411",
+    "prediction": 116,
+    "completion": "18+98: 6,1 1,1 -> 116\nFINAL: 116"
+  },
+  {
+    "id": "test_0412",
+    "prediction": 5350,
+    "completion": "55*9: 5,4 9,4 -> 495\n55*9: 5,4 9,4 -> 495\n495+4950: 5,0 4,1 4,1 5,0 -> 5445\n5445-95: 0,0 5,1 3,1 4,0 -> 5350\nFINAL: 5350"
+  },
+  {
+    "id": "test_0413",
+    "prediction": 17,
+    "completion": "52-35: 7,1 1,0 -> 17\nFINAL: 17"
+  },
+  {
+    "id": "test_0414",
+    "prediction": 63,
+    "completion": "36-15: 1,0 2,0 -> 21\n21*3: 3,0 6,0 -> 63\nFINAL: 63"
+  },
+  {
+    "id": "test_0415",
+    "prediction": 593,
+    "completion": "21*2: 2,0 4,0 -> 42\n21*3: 3,0 6,0 -> 63\n42+630: 2,0 7,0 6,0 -> 672\n672-79: 3,1 9,1 5,0 -> 593\nFINAL: 593"
+  },
+  {
+    "id": "test_0416",
+    "prediction": 366,
+    "completion": "11*5: 5,0 5,0 -> 55\n11*3: 3,0 3,0 -> 33\n55+330: 5,0 8,0 3,0 -> 385\n385-19: 6,1 6,0 3,0 -> 366\nFINAL: 366"
+  },
+  {
+    "id": "test_0417",
+    "prediction": 64,
+    "completion": "28-20: 8,0 0,0 -> 8\n8*8: 4,6 -> 64\nFINAL: 64"
+  },
+  {
+    "id": "test_0418",
+    "prediction": 126,
+    "completion": "95-32: 3,0 6,0 -> 63\n63*2: 6,0 2,1 -> 126\nFINAL: 126"
+  },
+  {
+    "id": "test_0419",
+    "prediction": 4268,
+    "completion": "44*8: 2,3 5,3 -> 352\n44*9: 6,3 9,3 -> 396\n352+3960: 2,0 1,1 3,1 4,0 -> 4312\n4312-44: 8,1 6,1 2,0 4,0 -> 4268\nFINAL: 4268"
+  },
+  {
+    "id": "test_0420",
+    "prediction": 644,
+    "completion": "92*7: 4,1 4,6 -> 644\nFINAL: 644"
+  },
+  {
+    "id": "test_0421",
+    "prediction": 192,
+    "completion": "48*4: 2,3 9,1 -> 192\nFINAL: 192"
+  },
+  {
+    "id": "test_0422",
+    "prediction": 17,
+    "completion": "94-77: 7,1 1,0 -> 17\nFINAL: 17"
+  },
+  {
+    "id": "test_0423",
+    "prediction": 717,
+    "completion": "17*4: 8,2 6,0 -> 68\n17*4: 8,2 6,0 -> 68\n68+680: 8,0 4,1 7,0 -> 748\n748-31: 7,0 1,0 7,0 -> 717\nFINAL: 717"
+  },
+  {
+    "id": "test_0424",
+    "prediction": 32,
+    "completion": "2*6: 2,1 -> 12\n20+12: 2,0 3,0 -> 32\nFINAL: 32"
+  },
+  {
+    "id": "test_0425",
+    "prediction": 31,
+    "completion": "73-42: 1,0 3,0 -> 31\nFINAL: 31"
+  },
+  {
+    "id": "test_0426",
+    "prediction": 5474,
+    "completion": "65*5: 5,2 2,3 -> 325\n65*8: 0,4 8,5 -> 520\n325+5200: 5,0 2,0 5,0 5,0 -> 5525\n5525-51: 4,0 7,1 4,0 5,0 -> 5474\nFINAL: 5474"
+  },
+  {
+    "id": "test_0427",
+    "prediction": 153,
+    "completion": "74+79: 3,1 5,1 -> 153\nFINAL: 153"
+  },
+  {
+    "id": "test_0428",
+    "prediction": 41,
+    "completion": "74-33: 1,0 4,0 -> 41\nFINAL: 41"
+  },
+  {
+    "id": "test_0429",
+    "prediction": 1180,
+    "completion": "14*7: 8,2 9,0 -> 98\n14*8: 2,3 1,1 -> 112\n98+1120: 8,0 1,1 2,0 1,0 -> 1218\n1218-28: 0,0 9,1 1,0 1,0 -> 1180\nFINAL: 1180"
+  },
+  {
+    "id": "test_0430",
+    "prediction": 408,
+    "completion": "51*8: 8,0 0,4 -> 408\nFINAL: 408"
+  },
+  {
+    "id": "test_0431",
+    "prediction": 18,
+    "completion": "64-62: 2,0 0,0 -> 2\n2*9: 8,1 -> 18\nFINAL: 18"
+  },
+  {
+    "id": "test_0432",
+    "prediction": 22,
+    "completion": "66-44: 2,0 2,0 -> 22\nFINAL: 22"
+  },
+  {
+    "id": "test_0433",
+    "prediction": 48,
+    "completion": "3*8: 4,2 -> 24\n24+24: 8,0 4,0 -> 48\nFINAL: 48"
+  },
+  {
+    "id": "test_0434",
+    "prediction": 20,
+    "completion": "83-63: 0,0 2,0 -> 20\nFINAL: 20"
+  },
+  {
+    "id": "test_0435",
+    "prediction": 113,
+    "completion": "55+58: 3,1 1,1 -> 113\nFINAL: 113"
+  },
+  {
+    "id": "test_0436",
+    "prediction": 90,
+    "completion": "91-81: 0,0 1,0 -> 10\n10*9: 0,0 9,0 -> 90\nFINAL: 90"
+  },
+  {
+    "id": "test_0437",
+    "prediction": 71,
+    "completion": "2*7: 4,1 -> 14\n57+14: 1,1 7,0 -> 71\nFINAL: 71"
+  },
+  {
+    "id": "test_0438",
+    "prediction": 1916,
+    "completion": "41*8: 8,0 2,3 -> 328\n41*4: 4,0 6,1 -> 164\n328+1640: 8,0 6,0 9,0 1,0 -> 1968\n1968-52: 6,0 1,0 9,0 1,0 -> 1916\nFINAL: 1916"
+  },
+  {
+    "id": "test_0439",
+    "prediction": 86,
+    "completion": "16+70: 6,0 8,0 -> 86\nFINAL: 86"
+  },
+  {
+    "id": "test_0440",
+    "prediction": 13,
+    "completion": "67-54: 3,0 1,0 -> 13\nFINAL: 13"
+  },
+  {
+    "id": "test_0441",
+    "prediction": 152,
+    "completion": "19*8: 2,7 5,1 -> 152\nFINAL: 152"
+  },
+  {
+    "id": "test_0442",
+    "prediction": 4080,
+    "completion": "54*7: 8,2 7,3 -> 378\n54*7: 8,2 7,3 -> 378\n378+3780: 8,0 5,1 1,1 4,0 -> 4158\n4158-78: 0,0 8,1 0,0 4,0 -> 4080\nFINAL: 4080"
+  },
+  {
+    "id": "test_0443",
+    "prediction": 24,
+    "completion": "76-70: 6,0 0,0 -> 6\n6*4: 4,2 -> 24\nFINAL: 24"
+  },
+  {
+    "id": "test_0444",
+    "prediction": 29,
+    "completion": "2*3: 6,0 -> 6\n23+6: 9,0 2,0 -> 29\nFINAL: 29"
+  },
+  {
+    "id": "test_0445",
+    "prediction": 9,
+    "completion": "94-85: 9,1 0,0 -> 9\nFINAL: 9"
+  },
+  {
+    "id": "test_0446",
+    "prediction": 99,
+    "completion": "32+67: 9,0 9,0 -> 99\nFINAL: 99"
+  },
+  {
+    "id": "test_0447",
+    "prediction": 252,
+    "completion": "36*7: 2,4 5,2 -> 252\nFINAL: 252"
+  },
+  {
+    "id": "test_0448",
+    "prediction": 123,
+    "completion": "50+73: 3,0 2,1 -> 123\nFINAL: 123"
+  },
+  {
+    "id": "test_0449",
+    "prediction": 10,
+    "completion": "25-15: 0,0 1,0 -> 10\nFINAL: 10"
+  },
+  {
+    "id": "test_0450",
+    "prediction": 504,
+    "completion": "63*8: 4,2 0,5 -> 504\nFINAL: 504"
+  },
+  {
+    "id": "test_0451",
+    "prediction": 215,
+    "completion": "92-49: 3,1 4,0 -> 43\n43*5: 5,1 1,2 -> 215\nFINAL: 215"
+  },
+  {
+    "id": "test_0452",
+    "prediction": 76,
+    "completion": "98-22: 6,0 7,0 -> 76\nFINAL: 76"
+  },
+  {
+    "id": "test_0453",
+    "prediction": 450,
+    "completion": "74-24: 0,0 5,0 -> 50\n50*9: 0,0 5,4 -> 450\nFINAL: 450"
+  },
+  {
+    "id": "test_0454",
+    "prediction": 61,
+    "completion": "3*4: 2,1 -> 12\n49+12: 1,1 6,0 -> 61\nFINAL: 61"
+  },
+  {
+    "id": "test_0455",
+    "prediction": 20,
+    "completion": "80-60: 0,0 2,0 -> 20\nFINAL: 20"
+  },
+  {
+    "id": "test_0456",
+    "prediction": 18,
+    "completion": "48-45: 3,0 0,0 -> 3\n3*6: 8,1 -> 18\nFINAL: 18"
+  },
+  {
+    "id": "test_0457",
+    "prediction": 1625,
+    "completion": "22*7: 4,1 5,1 -> 154\n22*7: 4,1 5,1 -> 154\n154+1540: 4,0 9,0 6,0 1,0 -> 1694\n1694-69: 5,1 2,0 6,0 1,0 -> 1625\nFINAL: 1625"
+  },
+  {
+    "id": "test_0458",
+    "prediction": 114,
+    "completion": "19*6: 4,5 1,1 -> 114\nFINAL: 114"
+  },
+  {
+    "id": "test_0459",
+    "prediction": 192,
+    "completion": "88-40: 8,0 4,0 -> 48\n48*4: 2,3 9,1 -> 192\nFINAL: 192"
+  },
+  {
+    "id": "test_0460",
+    "prediction": 5265,
+    "completion": "72*4: 8,0 8,2 -> 288\n72*7: 4,1 0,5 -> 504\n288+5040: 8,0 2,1 3,0 5,0 -> 5328\n5328-63: 5,0 6,1 2,0 5,0 -> 5265\nFINAL: 5265"
+  },
+  {
+    "id": "test_0461",
+    "prediction": 136,
+    "completion": "17*8: 6,5 2,1 -> 136\nFINAL: 136"
+  },
+  {
+    "id": "test_0462",
+    "prediction": 81,
+    "completion": "10+71: 1,0 8,0 -> 81\nFINAL: 81"
+  },
+  {
+    "id": "test_0463",
+    "prediction": 435,
+    "completion": "87*5: 5,3 3,4 -> 435\nFINAL: 435"
+  },
+  {
+    "id": "test_0464",
+    "prediction": 920,
+    "completion": "22*6: 2,1 3,1 -> 132\n22*4: 8,0 8,0 -> 88\n132+880: 2,0 1,1 0,1 -> 1012\n1012-92: 0,0 2,1 9,1 0,0 -> 920\nFINAL: 920"
+  },
+  {
+    "id": "test_0465",
+    "prediction": 79,
+    "completion": "98-19: 9,1 7,0 -> 79\nFINAL: 79"
+  },
+  {
+    "id": "test_0466",
+    "prediction": 104,
+    "completion": "6*7: 2,4 -> 42\n62+42: 4,0 0,1 -> 104\nFINAL: 104"
+  },
+  {
+    "id": "test_0467",
+    "prediction": 42,
+    "completion": "21*2: 2,0 4,0 -> 42\nFINAL: 42"
+  },
+  {
+    "id": "test_0468",
+    "prediction": 49,
+    "completion": "6*6: 6,3 -> 36\n13+36: 9,0 4,0 -> 49\nFINAL: 49"
+  },
+  {
+    "id": "test_0469",
+    "prediction": 356,
+    "completion": "89*4: 6,3 5,3 -> 356\nFINAL: 356"
+  },
+  {
+    "id": "test_0470",
+    "prediction": 98,
+    "completion": "14*7: 8,2 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0471",
+    "prediction": 87,
+    "completion": "5*7: 5,3 -> 35\n52+35: 7,0 8,0 -> 87\nFINAL: 87"
+  },
+  {
+    "id": "test_0472",
+    "prediction": 144,
+    "completion": "92-74: 8,1 1,0 -> 18\n18*8: 4,6 4,1 -> 144\nFINAL: 144"
+  },
+  {
+    "id": "test_0473",
+    "prediction": 71,
+    "completion": "5*7: 5,3 -> 35\n36+35: 1,1 7,0 -> 71\nFINAL: 71"
+  },
+  {
+    "id": "test_0474",
+    "prediction": 1140,
+    "completion": "26*7: 2,4 8,1 -> 182\n26*4: 4,2 0,1 -> 104\n182+1040: 2,0 2,1 2,0 1,0 -> 1222\n1222-82: 0,0 4,1 1,0 1,0 -> 1140\nFINAL: 1140"
+  },
+  {
+    "id": "test_0475",
+    "prediction": 2899,
+    "completion": "50*9: 0,0 5,4 -> 450\n50*5: 0,0 5,2 -> 250\n450+2500: 0,0 5,0 9,0 2,0 -> 2950\n2950-51: 9,1 9,1 8,0 2,0 -> 2899\nFINAL: 2899"
+  },
+  {
+    "id": "test_0476",
+    "prediction": 54,
+    "completion": "74-20: 4,0 5,0 -> 54\nFINAL: 54"
+  },
+  {
+    "id": "test_0477",
+    "prediction": 118,
+    "completion": "58+60: 8,0 1,1 -> 118\nFINAL: 118"
+  },
+  {
+    "id": "test_0478",
+    "prediction": 115,
+    "completion": "42+73: 5,0 1,1 -> 115\nFINAL: 115"
+  },
+  {
+    "id": "test_0479",
+    "prediction": 92,
+    "completion": "97-74: 3,0 2,0 -> 23\n23*4: 2,1 9,0 -> 92\nFINAL: 92"
+  },
+  {
+    "id": "test_0480",
+    "prediction": 182,
+    "completion": "91*2: 2,0 8,1 -> 182\nFINAL: 182"
+  },
+  {
+    "id": "test_0481",
+    "prediction": 967,
+    "completion": "14*6: 4,2 8,0 -> 84\n14*7: 8,2 9,0 -> 98\n84+980: 4,0 6,1 0,1 -> 1064\n1064-97: 7,1 6,1 9,1 0,0 -> 967\nFINAL: 967"
+  },
+  {
+    "id": "test_0482",
+    "prediction": 45,
+    "completion": "85-40: 5,0 4,0 -> 45\nFINAL: 45"
+  },
+  {
+    "id": "test_0483",
+    "prediction": 53,
+    "completion": "6*6: 6,3 -> 36\n17+36: 3,1 5,0 -> 53\nFINAL: 53"
+  },
+  {
+    "id": "test_0484",
+    "prediction": 24,
+    "completion": "79-55: 4,0 2,0 -> 24\nFINAL: 24"
+  },
+  {
+    "id": "test_0485",
+    "prediction": 98,
+    "completion": "4*5: 0,2 -> 20\n78+20: 8,0 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0486",
+    "prediction": 92,
+    "completion": "23*4: 2,1 9,0 -> 92\nFINAL: 92"
+  },
+  {
+    "id": "test_0487",
+    "prediction": 66,
+    "completion": "49-16: 3,0 3,0 -> 33\n33*2: 6,0 6,0 -> 66\nFINAL: 66"
+  },
+  {
+    "id": "test_0488",
+    "prediction": 150,
+    "completion": "43-18: 5,1 2,0 -> 25\n25*6: 0,3 5,1 -> 150\nFINAL: 150"
+  },
+  {
+    "id": "test_0489",
+    "prediction": 460,
+    "completion": "92*5: 0,1 6,4 -> 460\nFINAL: 460"
+  },
+  {
+    "id": "test_0490",
+    "prediction": 45,
+    "completion": "90-45: 5,1 4,0 -> 45\nFINAL: 45"
+  },
+  {
+    "id": "test_0491",
+    "prediction": 2431,
+    "completion": "35*2: 0,1 7,0 -> 70\n35*7: 5,3 4,2 -> 245\n70+2450: 0,0 2,1 5,0 2,0 -> 2520\n2520-89: 1,1 3,1 4,0 2,0 -> 2431\nFINAL: 2431"
+  },
+  {
+    "id": "test_0492",
+    "prediction": 70,
+    "completion": "34+36: 0,1 7,0 -> 70\nFINAL: 70"
+  },
+  {
+    "id": "test_0493",
+    "prediction": 585,
+    "completion": "65*9: 5,4 8,5 -> 585\nFINAL: 585"
+  },
+  {
+    "id": "test_0494",
+    "prediction": 152,
+    "completion": "53+99: 2,1 5,1 -> 152\nFINAL: 152"
+  },
+  {
+    "id": "test_0495",
+    "prediction": 63,
+    "completion": "65-56: 9,1 0,0 -> 9\n9*7: 3,6 -> 63\nFINAL: 63"
+  },
+  {
+    "id": "test_0496",
+    "prediction": 72,
+    "completion": "54-45: 9,1 0,0 -> 9\n9*8: 2,7 -> 72\nFINAL: 72"
+  },
+  {
+    "id": "test_0497",
+    "prediction": 98,
+    "completion": "8*9: 2,7 -> 72\n26+72: 8,0 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0498",
+    "prediction": 96,
+    "completion": "38+58: 6,1 9,0 -> 96\nFINAL: 96"
+  },
+  {
+    "id": "test_0499",
+    "prediction": 20,
+    "completion": "2*4: 8,0 -> 8\n12+8: 0,1 2,0 -> 20\nFINAL: 20"
+  },
+  {
+    "id": "test_0500",
+    "prediction": 86,
+    "completion": "17+69: 6,1 8,0 -> 86\nFINAL: 86"
+  },
+  {
+    "id": "test_0501",
+    "prediction": 108,
+    "completion": "21+87: 8,0 0,1 -> 108\nFINAL: 108"
+  },
+  {
+    "id": "test_0502",
+    "prediction": 144,
+    "completion": "59+85: 4,1 4,1 -> 144\nFINAL: 144"
+  },
+  {
+    "id": "test_0503",
+    "prediction": 180,
+    "completion": "84+96: 0,1 8,1 -> 180\nFINAL: 180"
+  },
+  {
+    "id": "test_0504",
+    "prediction": 39,
+    "completion": "62-23: 9,1 3,0 -> 39\nFINAL: 39"
+  },
+  {
+    "id": "test_0505",
+    "prediction": 520,
+    "completion": "65*8: 0,4 2,5 -> 520\nFINAL: 520"
+  },
+  {
+    "id": "test_0506",
+    "prediction": 539,
+    "completion": "91-14: 7,1 7,0 -> 77\n77*7: 9,4 9,5 -> 539\nFINAL: 539"
+  },
+  {
+    "id": "test_0507",
+    "prediction": 61,
+    "completion": "97-36: 1,0 6,0 -> 61\nFINAL: 61"
+  },
+  {
+    "id": "test_0508",
+    "prediction": 90,
+    "completion": "21+69: 0,1 9,0 -> 90\nFINAL: 90"
+  },
+  {
+    "id": "test_0509",
+    "prediction": 84,
+    "completion": "21*4: 4,0 8,0 -> 84\nFINAL: 84"
+  },
+  {
+    "id": "test_0510",
+    "prediction": 35,
+    "completion": "54-19: 5,1 3,0 -> 35\nFINAL: 35"
+  },
+  {
+    "id": "test_0511",
+    "prediction": 216,
+    "completion": "54*4: 6,1 1,2 -> 216\nFINAL: 216"
+  },
+  {
+    "id": "test_0512",
+    "prediction": 69,
+    "completion": "3*9: 7,2 -> 27\n42+27: 9,0 6,0 -> 69\nFINAL: 69"
+  },
+  {
+    "id": "test_0513",
+    "prediction": 91,
+    "completion": "25+66: 1,1 9,0 -> 91\nFINAL: 91"
+  },
+  {
+    "id": "test_0514",
+    "prediction": 102,
+    "completion": "54-20: 4,0 3,0 -> 34\n34*3: 2,1 0,1 -> 102\nFINAL: 102"
+  },
+  {
+    "id": "test_0515",
+    "prediction": 26,
+    "completion": "54-28: 6,1 2,0 -> 26\nFINAL: 26"
+  },
+  {
+    "id": "test_0516",
+    "prediction": 61,
+    "completion": "2*4: 8,0 -> 8\n53+8: 1,1 6,0 -> 61\nFINAL: 61"
+  },
+  {
+    "id": "test_0517",
+    "prediction": 320,
+    "completion": "51-11: 0,0 4,0 -> 40\n40*8: 0,0 2,3 -> 320\nFINAL: 320"
+  },
+  {
+    "id": "test_0518",
+    "prediction": 63,
+    "completion": "93-30: 3,0 6,0 -> 63\nFINAL: 63"
+  },
+  {
+    "id": "test_0519",
+    "prediction": 94,
+    "completion": "2*8: 6,1 -> 16\n78+16: 4,1 9,0 -> 94\nFINAL: 94"
+  },
+  {
+    "id": "test_0520",
+    "prediction": 297,
+    "completion": "99*3: 7,2 9,2 -> 297\nFINAL: 297"
+  },
+  {
+    "id": "test_0521",
+    "prediction": 22,
+    "completion": "35-13: 2,0 2,0 -> 22\nFINAL: 22"
+  },
+  {
+    "id": "test_0522",
+    "prediction": 252,
+    "completion": "42*6: 2,1 5,2 -> 252\nFINAL: 252"
+  },
+  {
+    "id": "test_0523",
+    "prediction": 117,
+    "completion": "74-61: 3,0 1,0 -> 13\n13*9: 7,2 1,1 -> 117\nFINAL: 117"
+  },
+  {
+    "id": "test_0524",
+    "prediction": 244,
+    "completion": "61*4: 4,0 4,2 -> 244\nFINAL: 244"
+  },
+  {
+    "id": "test_0525",
+    "prediction": 49,
+    "completion": "29-22: 7,0 0,0 -> 7\n7*7: 9,4 -> 49\nFINAL: 49"
+  },
+  {
+    "id": "test_0526",
+    "prediction": 208,
+    "completion": "82-56: 6,1 2,0 -> 26\n26*8: 8,4 0,2 -> 208\nFINAL: 208"
+  },
+  {
+    "id": "test_0527",
+    "prediction": 23,
+    "completion": "2*6: 2,1 -> 12\n11+12: 3,0 2,0 -> 23\nFINAL: 23"
+  },
+  {
+    "id": "test_0528",
+    "prediction": 144,
+    "completion": "64+80: 4,0 4,1 -> 144\nFINAL: 144"
+  },
+  {
+    "id": "test_0529",
+    "prediction": 2096,
+    "completion": "25*5: 5,2 2,1 -> 125\n25*8: 0,4 0,2 -> 200\n125+2000: 5,0 2,0 1,0 2,0 -> 2125\n2125-29: 6,1 9,1 0,0 2,0 -> 2096\nFINAL: 2096"
+  },
+  {
+    "id": "test_0530",
+    "prediction": 1,
+    "completion": "90-89: 1,1 0,0 -> 1\nFINAL: 1"
+  },
+  {
+    "id": "test_0531",
+    "prediction": 182,
+    "completion": "84+98: 2,1 8,1 -> 182\nFINAL: 182"
+  },
+  {
+    "id": "test_0532",
+    "prediction": 95,
+    "completion": "3*8: 4,2 -> 24\n71+24: 5,0 9,0 -> 95\nFINAL: 95"
+  },
+  {
+    "id": "test_0533",
+    "prediction": 98,
+    "completion": "25+73: 8,0 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0534",
+    "prediction": 641,
+    "completion": "23*0: 0,0 0,0 -> 0\n23*3: 9,0 6,0 -> 69\n0+690: 0,0 9,0 6,0 -> 690\n690-49: 1,1 4,0 6,0 -> 641\nFINAL: 641"
+  },
+  {
+    "id": "test_0535",
+    "prediction": 82,
+    "completion": "92-10: 2,0 8,0 -> 82\nFINAL: 82"
+  },
+  {
+    "id": "test_0536",
+    "prediction": 105,
+    "completion": "45+60: 5,0 0,1 -> 105\nFINAL: 105"
+  },
+  {
+    "id": "test_0537",
+    "prediction": 630,
+    "completion": "70*9: 0,0 3,6 -> 630\nFINAL: 630"
+  },
+  {
+    "id": "test_0538",
+    "prediction": 3825,
+    "completion": "58*7: 6,5 0,4 -> 406\n58*6: 8,4 4,3 -> 348\n406+3480: 6,0 8,0 8,0 3,0 -> 3886\n3886-61: 5,0 2,0 8,0 3,0 -> 3825\nFINAL: 3825"
+  },
+  {
+    "id": "test_0539",
+    "prediction": 121,
+    "completion": "7*8: 6,5 -> 56\n65+56: 1,1 2,1 -> 121\nFINAL: 121"
+  },
+  {
+    "id": "test_0540",
+    "prediction": 111,
+    "completion": "72-35: 7,1 3,0 -> 37\n37*3: 1,2 1,1 -> 111\nFINAL: 111"
+  },
+  {
+    "id": "test_0541",
+    "prediction": 90,
+    "completion": "44+46: 0,1 9,0 -> 90\nFINAL: 90"
+  },
+  {
+    "id": "test_0542",
+    "prediction": 483,
+    "completion": "84-15: 9,1 6,0 -> 69\n69*7: 3,6 8,4 -> 483\nFINAL: 483"
+  },
+  {
+    "id": "test_0543",
+    "prediction": 948,
+    "completion": "16*2: 2,1 3,0 -> 32\n16*6: 6,3 9,0 -> 96\n32+960: 2,0 9,0 9,0 -> 992\n992-44: 8,1 4,0 9,0 -> 948\nFINAL: 948"
+  },
+  {
+    "id": "test_0544",
+    "prediction": 127,
+    "completion": "7*9: 3,6 -> 63\n64+63: 7,0 2,1 -> 127\nFINAL: 127"
+  },
+  {
+    "id": "test_0545",
+    "prediction": 3787,
+    "completion": "44*8: 2,3 5,3 -> 352\n44*8: 2,3 5,3 -> 352\n352+3520: 2,0 7,0 8,0 3,0 -> 3872\n3872-85: 7,1 8,1 7,0 3,0 -> 3787\nFINAL: 3787"
+  },
+  {
+    "id": "test_0546",
+    "prediction": 152,
+    "completion": "62+90: 2,0 5,1 -> 152\nFINAL: 152"
+  },
+  {
+    "id": "test_0547",
+    "prediction": 79,
+    "completion": "3*6: 8,1 -> 18\n61+18: 9,0 7,0 -> 79\nFINAL: 79"
+  },
+  {
+    "id": "test_0548",
+    "prediction": 150,
+    "completion": "8*9: 2,7 -> 72\n78+72: 0,1 5,1 -> 150\nFINAL: 150"
+  },
+  {
+    "id": "test_0549",
+    "prediction": 1457,
+    "completion": "30*1: 0,0 3,0 -> 30\n30*5: 0,0 5,1 -> 150\n30+1500: 0,0 3,0 5,0 1,0 -> 1530\n1530-73: 7,1 5,1 4,0 1,0 -> 1457\nFINAL: 1457"
+  },
+  {
+    "id": "test_0550",
+    "prediction": 1278,
+    "completion": "22*0: 0,0 0,0 -> 0\n22*6: 2,1 3,1 -> 132\n0+1320: 0,0 2,0 3,0 1,0 -> 1320\n1320-42: 8,1 7,1 2,0 1,0 -> 1278\nFINAL: 1278"
+  },
+  {
+    "id": "test_0551",
+    "prediction": 88,
+    "completion": "17+71: 8,0 8,0 -> 88\nFINAL: 88"
+  },
+  {
+    "id": "test_0552",
+    "prediction": 5,
+    "completion": "58-57: 1,0 0,0 -> 1\n1*5: 5,0 -> 5\nFINAL: 5"
+  },
+  {
+    "id": "test_0553",
+    "prediction": 31,
+    "completion": "4*5: 0,2 -> 20\n11+20: 1,0 3,0 -> 31\nFINAL: 31"
+  },
+  {
+    "id": "test_0554",
+    "prediction": 597,
+    "completion": "11*3: 3,0 3,0 -> 33\n11*6: 6,0 6,0 -> 66\n33+660: 3,0 9,0 6,0 -> 693\n693-96: 7,1 9,1 5,0 -> 597\nFINAL: 597"
+  },
+  {
+    "id": "test_0555",
+    "prediction": 151,
+    "completion": "71+80: 1,0 5,1 -> 151\nFINAL: 151"
+  },
+  {
+    "id": "test_0556",
+    "prediction": 98,
+    "completion": "49*2: 8,1 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0557",
+    "prediction": 88,
+    "completion": "98-10: 8,0 8,0 -> 88\nFINAL: 88"
+  },
+  {
+    "id": "test_0558",
+    "prediction": 1525,
+    "completion": "33*7: 1,2 3,2 -> 231\n33*4: 2,1 3,1 -> 132\n231+1320: 1,0 5,0 5,0 1,0 -> 1551\n1551-26: 5,1 2,0 5,0 1,0 -> 1525\nFINAL: 1525"
+  },
+  {
+    "id": "test_0559",
+    "prediction": 43,
+    "completion": "3*9: 7,2 -> 27\n16+27: 3,1 4,0 -> 43\nFINAL: 43"
+  },
+  {
+    "id": "test_0560",
+    "prediction": 2157,
+    "completion": "29*5: 5,4 4,1 -> 145\n29*7: 3,6 0,2 -> 203\n145+2030: 5,0 7,0 1,0 2,0 -> 2175\n2175-18: 7,1 5,0 1,0 2,0 -> 2157\nFINAL: 2157"
+  },
+  {
+    "id": "test_0561",
+    "prediction": 52,
+    "completion": "3*5: 5,1 -> 15\n37+15: 2,1 5,0 -> 52\nFINAL: 52"
+  },
+  {
+    "id": "test_0562",
+    "prediction": 1847,
+    "completion": "20*4: 0,0 8,0 -> 80\n20*9: 0,0 8,1 -> 180\n80+1800: 0,0 8,0 8,0 1,0 -> 1880\n1880-33: 7,1 4,0 8,0 1,0 -> 1847\nFINAL: 1847"
+  },
+  {
+    "id": "test_0563",
+    "prediction": 96,
+    "completion": "2*4: 8,0 -> 8\n88+8: 6,1 9,0 -> 96\nFINAL: 96"
+  },
+  {
+    "id": "test_0564",
+    "prediction": 256,
+    "completion": "64*4: 6,1 7,2 -> 256\nFINAL: 256"
+  },
+  {
+    "id": "test_0565",
+    "prediction": 3846,
+    "completion": "57*9: 3,6 1,5 -> 513\n57*6: 2,4 4,3 -> 342\n513+3420: 3,0 3,0 9,0 3,0 -> 3933\n3933-87: 6,1 4,1 8,0 3,0 -> 3846\nFINAL: 3846"
+  },
+  {
+    "id": "test_0566",
+    "prediction": 142,
+    "completion": "69+73: 2,1 4,1 -> 142\nFINAL: 142"
+  },
+  {
+    "id": "test_0567",
+    "prediction": 98,
+    "completion": "7*8: 6,5 -> 56\n42+56: 8,0 9,0 -> 98\nFINAL: 98"
+  },
+  {
+    "id": "test_0568",
+    "prediction": 2933,
+    "completion": "36*4: 4,2 4,1 -> 144\n36*8: 8,4 0,3 -> 288\n144+2880: 4,0 2,1 0,1 3,0 -> 3024\n3024-91: 3,0 3,1 9,1 2,0 -> 2933\nFINAL: 2933"
+  },
+  {
+    "id": "test_0569",
+    "prediction": 406,
+    "completion": "86-28: 8,1 5,0 -> 58\n58*7: 6,5 0,4 -> 406\nFINAL: 406"
+  },
+  {
+    "id": "test_0570",
+    "prediction": 102,
+    "completion": "34+68: 2,1 0,1 -> 102\nFINAL: 102"
+  },
+  {
+    "id": "test_0571",
+    "prediction": 44,
+    "completion": "82-38: 4,1 4,0 -> 44\nFINAL: 44"
+  },
+  {
+    "id": "test_0572",
+    "prediction": 22,
+    "completion": "72-50: 2,0 2,0 -> 22\nFINAL: 22"
+  },
+  {
+    "id": "test_0573",
+    "prediction": 6276,
+    "completion": "79*0: 0,0 0,0 -> 0\n79*8: 2,7 1,6 -> 632\n0+6320: 0,0 2,0 3,0 6,0 -> 6320\n6320-44: 6,1 7,1 2,0 6,0 -> 6276\nFINAL: 6276"
+  },
+  {
+    "id": "test_0574",
+    "prediction": 132,
+    "completion": "6*8: 8,4 -> 48\n84+48: 2,1 3,1 -> 132\nFINAL: 132"
+  },
+  {
+    "id": "test_0575",
+    "prediction": 156,
+    "completion": "8*8: 4,6 -> 64\n92+64: 6,0 5,1 -> 156\nFINAL: 156"
+  },
+  {
+    "id": "test_0576",
+    "prediction": 67,
+    "completion": "2*8: 6,1 -> 16\n51+16: 7,0 6,0 -> 67\nFINAL: 67"
+  },
+  {
+    "id": "test_0577",
+    "prediction": 736,
+    "completion": "11*2: 2,0 2,0 -> 22\n11*7: 7,0 7,0 -> 77\n22+770: 2,0 9,0 7,0 -> 792\n792-56: 6,1 3,0 7,0 -> 736\nFINAL: 736"
+  },
+  {
+    "id": "test_0578",
+    "prediction": 151,
+    "completion": "67+84: 1,1 5,1 -> 151\nFINAL: 151"
+  },
+  {
+    "id": "test_0579",
+    "prediction": 104,
+    "completion": "70-18: 2,1 5,0 -> 52\n52*2: 4,0 0,1 -> 104\nFINAL: 104"
+  },
+  {
+    "id": "test_0580",
+    "prediction": 70,
+    "completion": "2*7: 4,1 -> 14\n56+14: 0,1 7,0 -> 70\nFINAL: 70"
+  },
+  {
+    "id": "test_0581",
+    "prediction": 44,
+    "completion": "48-26: 2,0 2,0 -> 22\n22*2: 4,0 4,0 -> 44\nFINAL: 44"
+  },
+  {
+    "id": "test_0582",
+    "prediction": 117,
+    "completion": "3*6: 8,1 -> 18\n99+18: 7,1 1,1 -> 117\nFINAL: 117"
+  },
+  {
+    "id": "test_0583",
+    "prediction": 4150,
+    "completion": "50*4: 0,0 0,2 -> 200\n50*8: 0,0 0,4 -> 400\n200+4000: 0,0 0,0 2,0 4,0 -> 4200\n4200-50: 0,0 5,1 1,0 4,0 -> 4150\nFINAL: 4150"
+  },
+  {
+    "id": "test_0584",
+    "prediction": 50,
+    "completion": "35-25: 0,0 1,0 -> 10\n10*5: 0,0 5,0 -> 50\nFINAL: 50"
+  },
+  {
+    "id": "test_0585",
+    "prediction": 342,
+    "completion": "56-18: 8,1 3,0 -> 38\n38*9: 2,7 4,3 -> 342\nFINAL: 342"
+  },
+  {
+    "id": "test_0586",
+    "prediction": 73,
+    "completion": "7*8: 6,5 -> 56\n17+56: 3,1 7,0 -> 73\nFINAL: 73"
+  },
+  {
+    "id": "test_0587",
+    "prediction": 117,
+    "completion": "8*9: 2,7 -> 72\n45+72: 7,0 1,1 -> 117\nFINAL: 117"
+  },
+  {
+    "id": "test_0588",
+    "prediction": 624,
+    "completion": "12*6: 2,1 7,0 -> 72\n12*5: 0,1 6,0 -> 60\n72+600: 2,0 7,0 6,0 -> 672\n672-48: 4,1 2,0 6,0 -> 624\nFINAL: 624"
+  },
+  {
+    "id": "test_0589",
+    "prediction": 265,
+    "completion": "70-17: 3,1 5,0 -> 53\n53*5: 5,1 6,2 -> 265\nFINAL: 265"
+  },
+  {
+    "id": "test_0590",
+    "prediction": 8577,
+    "completion": "91*5: 5,0 5,4 -> 455\n91*9: 9,0 1,8 -> 819\n455+8190: 5,0 4,1 6,0 8,0 -> 8645\n8645-68: 7,1 7,1 5,0 8,0 -> 8577\nFINAL: 8577"
+  },
+  {
+    "id": "test_0591",
+    "prediction": 198,
+    "completion": "22*9: 8,1 9,1 -> 198\nFINAL: 198"
+  },
+  {
+    "id": "test_0592",
+    "prediction": 362,
+    "completion": "67*6: 2,4 6,3 -> 362\nFINAL: 362"
+  },
+  {
+    "id": "test_0593",
+    "prediction": 115,
+    "completion": "50+65: 5,0 1,1 -> 115\nFINAL: 115"
+  },
+  {
+    "id": "test_0594",
+    "prediction": 413,
+    "completion": "88-29: 9,1 5,0 -> 59\n59*7: 3,6 1,4 -> 413\nFINAL: 413"
+  },
+  {
+    "id": "test_0595",
+    "prediction": 30,
+    "completion": "3*3: 9,0 -> 9\n21+9: 0,1 3,0 -> 30\nFINAL: 30"
+  },
+  {
+    "id": "test_0596",
+    "prediction": 1456,
+    "completion": "38*9: 2,7 4,3 -> 342\n38*3: 4,2 1,1 -> 114\n342+1140: 2,0 8,0 4,0 1,0 -> 1482\n1482-26: 6,1 5,0 4,0 1,0 -> 1456\nFINAL: 1456"
+  },
+  {
+    "id": "test_0597",
+    "prediction": 60,
+    "completion": "93-33: 0,0 6,0 -> 60\nFINAL: 60"
+  },
+  {
+    "id": "test_0598",
+    "prediction": 464,
+    "completion": "76-18: 8,1 5,0 -> 58\n58*8: 4,6 6,4 -> 464\nFINAL: 464"
+  },
+  {
+    "id": "test_0599",
+    "prediction": 192,
+    "completion": "76-44: 2,0 3,0 -> 32\n32*6: 2,1 9,1 -> 192\nFINAL: 192"
+  }
+]

@@ -1,0 +1,2 @@
+ChatGPT-assisted implementation. Planned 30-epoch cosine schedule; automatic stop after epoch 12. Checkpoint selection by validation accuracy, first tie. Runtime and peak memory are per final session if resumed. Use final/requirements.txt. From final/ with the official CSVs present, train with: python train.py --output NEW_RUN --arch mlp --epochs 30 --weak-weight 1 --grpo-steps 600 --trace
+Inference: python infer.py --final . --data test.csv --sample sample_submission.csv --output submission.csv

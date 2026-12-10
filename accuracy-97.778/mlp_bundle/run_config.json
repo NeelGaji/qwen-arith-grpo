@@ -1,0 +1,7 @@
+{
+  "trace": true,
+  "arch": "mlp",
+  "epochs": 30,
+  "weak_weight": 1,
+  "grpo_steps": 600
+}

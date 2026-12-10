@@ -1,0 +1,36 @@
+{
+  "trace": true,
+  "max_new_tokens": 128,
+  "seed": 42,
+  "sft": {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/sft/checkpoint-1356",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  },
+  "grpo": {
+    "checkpoint": "/content/drive/MyDrive/Arithmetic_Experiment4_MLP_20261210/trace/mlp_sft30_w1_grpo600/grpo/checkpoint-100",
+    "all": 0.9966666666666667,
+    "easy": 1.0,
+    "medium": 0.99,
+    "hard": 1.0,
+    "mul_sub": 1.0
+  },
+  "parameters": 964608,
+  "architecture": "mlp",
+  "rank_pattern": {
+    "q_proj": 1,
+    "k_proj": 1,
+    "v_proj": 1,
+    "o_proj": 1,
+    "gate_proj": 2,
+    "up_proj": 2,
+    "down_proj": 2
+  },
+  "epochs": 12,
+  "planned_sft_epochs": 30,
+  "weak_weight": 1,
+  "grpo_steps": 600
+}
