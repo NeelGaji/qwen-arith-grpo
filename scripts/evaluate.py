@@ -111,7 +111,7 @@ def run_one(tok, model, df, args, template):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", default="data")
-    ap.add_argument("--split", default="validation", choices=["train", "validation"])
+    ap.add_argument("--split", default="validation", help="train, validation, or synth_eval_hard (see make_synth_eval.py)")
     ap.add_argument("--template", default=None, help="single template (kept for compatibility)")
     ap.add_argument("--templates", default=None,
                     help="comma-separated templates, or 'all'. Model is loaded once; a comparison "
